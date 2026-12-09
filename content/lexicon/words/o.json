@@ -1,0 +1,807 @@
+[
+  {
+    "id": "vocab-0051",
+    "type": "vocabulary",
+    "word": "Opulent",
+    "hindiMeaning": "धनी / भव्य",
+    "partOfSpeech": "adjective",
+    "pronunciation": "OP-yuh-luhnt",
+    "englishMeaning": "Ostentatiously rich and luxurious or lavish.",
+    "synonyms": [
+      "luxurious",
+      "sumptuous",
+      "lavish"
+    ],
+    "antonyms": [
+      "sparse",
+      "austere"
+    ],
+    "examples": [
+      "The delegates attended an opulent banquet downtown.",
+      "Opulent interiors characterized the heritage hotel."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0083",
+    "type": "vocabulary",
+    "word": "Obfuscate",
+    "hindiMeaning": "भ्रमित करना / अस्पष्ट करना",
+    "partOfSpeech": "verb",
+    "pronunciation": "OB-fyuh-skayt",
+    "englishMeaning": "Render obscure, unclear, or unintelligible.",
+    "synonyms": [
+      "confuse",
+      "muddy",
+      "cloud"
+    ],
+    "antonyms": [
+      "clarify",
+      "illuminate"
+    ],
+    "examples": [
+      "Corporate jargon was used to obfuscate declining returns.",
+      "Politicians often obfuscate accountability in scandals."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "verb",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0110",
+    "type": "vocabulary",
+    "word": "Onerous",
+    "hindiMeaning": "कठिन / कष्टदायक",
+    "partOfSpeech": "adjective",
+    "pronunciation": "OH-ner-uhs",
+    "englishMeaning": "Involving an amount of effort and difficulty that is oppressively burdensome.",
+    "synonyms": [
+      "burdensome",
+      "arduous",
+      "strenuous"
+    ],
+    "antonyms": [
+      "effortless",
+      "facile"
+    ],
+    "examples": [
+      "Complying with cross-border sanctions imposed onerous documentation duties.",
+      "The debt repayment schedule became increasingly onerous as revenue dipped."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-020",
+    "type": "vocabulary",
+    "word": "Obviate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "ज़रूरत समाप्त करना",
+    "englishMeaning": "Remove a need or difficulty in advance.",
+    "synonyms": [
+      "preclude"
+    ],
+    "antonyms": [
+      "necessitate"
+    ],
+    "examples": [
+      "A single ticket could obviate the need to queue twice.",
+      "Remote readings obviated the need for weekly site visits."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-043",
+    "type": "vocabulary",
+    "word": "Obstinacy",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "हठ",
+    "englishMeaning": "Stubborn refusal to change one’s course or opinion.",
+    "synonyms": [
+      "inflexibility"
+    ],
+    "antonyms": [
+      "amenability"
+    ],
+    "examples": [
+      "His obstinacy prolonged a dispute that could have been settled.",
+      "The negotiator confused steadfastness with obstinacy."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-044",
+    "type": "vocabulary",
+    "word": "Ostentation",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "दिखावा",
+    "englishMeaning": "A conspicuous display intended to impress.",
+    "synonyms": [
+      "showiness"
+    ],
+    "antonyms": [
+      "restraint"
+    ],
+    "examples": [
+      "The architect avoided the ostentation of the neighbouring towers.",
+      "The ceremony was remarkable for its lack of ostentation."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-obdurate",
+    "type": "vocabulary",
+    "word": "Obdurate",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "हठी",
+    "englishMeaning": "Stubbornly refusing to change one's mind.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an obdurate witness",
+      "remain obdurate despite appeals"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-obeisance",
+    "type": "vocabulary",
+    "word": "Obeisance",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "आदरपूर्ण नमन",
+    "englishMeaning": "A gesture showing great respect or submission.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "make an obeisance to the monarch",
+      "regard ritual obeisance as outdated"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-obliterate",
+    "type": "vocabulary",
+    "word": "Obliterate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "नामोनिशान मिटाना",
+    "englishMeaning": "Destroy every visible trace of something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "obliterate tracks in the snow",
+      "obliterate an inscription by grinding the stone"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-oblique",
+    "type": "vocabulary",
+    "word": "Oblique",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अप्रत्यक्ष",
+    "englishMeaning": "Indirect in expression or approach.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an oblique reference to a scandal",
+      "give an oblique warning"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-oblivious",
+    "type": "vocabulary",
+    "word": "Oblivious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अनजान",
+    "englishMeaning": "Unaware of what is happening nearby.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "oblivious to the noise",
+      "remain oblivious to the change"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-obloquy",
+    "type": "vocabulary",
+    "word": "Obloquy",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "सार्वजनिक निंदा",
+    "englishMeaning": "Strong public abuse or condemnation.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "endure obloquy after the disclosure",
+      "subject a dissenter to obloquy"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-obscure",
+    "type": "vocabulary",
+    "word": "Obscure",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अल्पज्ञात",
+    "englishMeaning": "Little known or difficult to discover.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an obscure eighteenth-century pamphlet",
+      "consult an obscure regional writer"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-obsequious",
+    "type": "vocabulary",
+    "word": "Obsequious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "चापलूस",
+    "englishMeaning": "Excessively eager to please someone powerful.",
+    "synonyms": [
+      "servile",
+      "fawning"
+    ],
+    "antonyms": [],
+    "examples": [
+      "an obsequious greeting",
+      "an obsequious assistant seeking promotion"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-obstinate",
+    "type": "vocabulary",
+    "word": "Obstinate",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "हठी",
+    "englishMeaning": "Unreasonably unwilling to change.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an obstinate refusal to apologise",
+      "remain obstinate despite new evidence"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-obstreperous",
+    "type": "vocabulary",
+    "word": "Obstreperous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "शोरगुल वाला और बेकाबू",
+    "englishMeaning": "Noisy and difficult to control.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an obstreperous crowd",
+      "quiet an obstreperous gathering"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-obtuse",
+    "type": "vocabulary",
+    "word": "Obtuse",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "मंदबुद्धि",
+    "englishMeaning": "Slow or unwilling to understand an obvious point.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an obtuse reading of the warning",
+      "pretend to be obtuse about the complaint"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-odious",
+    "type": "vocabulary",
+    "word": "Odious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "घृणित",
+    "englishMeaning": "Extremely unpleasant or hateful.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an odious system of forced labour",
+      "consider it an odious accusation"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-officious",
+    "type": "vocabulary",
+    "word": "Officious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अनावश्यक हस्तक्षेप करने वाला",
+    "englishMeaning": "Intrusively eager to exercise authority or help.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an officious clerk",
+      "resent officious advice from a stranger"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ominous",
+    "type": "vocabulary",
+    "word": "Ominous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अशुभ संकेत वाला",
+    "englishMeaning": "Suggesting something unpleasant is about to happen.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an ominous silence after the warning",
+      "notice ominous cracks in the wall"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-omnipotent",
+    "type": "vocabulary",
+    "word": "Omnipotent",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सर्वशक्तिमान",
+    "englishMeaning": "Having unlimited power.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an omnipotent deity",
+      "portray a ruler as virtually omnipotent"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-omniscient",
+    "type": "vocabulary",
+    "word": "Omniscient",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सर्वज्ञ",
+    "englishMeaning": "Knowing everything.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an omniscient narrator in a novel",
+      "pretend to be omniscient about world affairs"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-opaque",
+    "type": "vocabulary",
+    "word": "Opaque",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अपारदर्शी",
+    "englishMeaning": "Not allowing light to pass through clearly.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "opaque glass in a bathroom",
+      "use an opaque cover to block sunlight"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-opprobrium",
+    "type": "vocabulary",
+    "word": "Opprobrium",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "लोक-निंदा",
+    "englishMeaning": "Severe public criticism or disgrace.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "attract opprobrium for corruption",
+      "endure the opprobrium of former supporters"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ornate",
+    "type": "vocabulary",
+    "word": "Ornate",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अलंकारपूर्ण",
+    "englishMeaning": "Elaborately decorated.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an ornate doorway",
+      "an ornate frame around a plain picture"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-oscillate",
+    "type": "vocabulary",
+    "word": "Oscillate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "दोलन करना",
+    "englishMeaning": "Move repeatedly back and forth.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "oscillate about a central point",
+      "oscillate between two policy positions"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ostracise",
+    "type": "vocabulary",
+    "word": "Ostracise",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बहिष्कृत करना",
+    "englishMeaning": "Exclude someone from a group or society.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "ostracise a dissenter",
+      "ostracise a student for breaking a custom"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-outlandish",
+    "type": "vocabulary",
+    "word": "Outlandish",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अजीबोगरीब",
+    "englishMeaning": "Strikingly bizarre or unfamiliar.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an outlandish costume",
+      "dismiss an outlandish claim"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-overt",
+    "type": "vocabulary",
+    "word": "Overt",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "खुला",
+    "englishMeaning": "Openly shown or done.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "overt discrimination in hiring",
+      "make an overt bid for leadership"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  }
+]

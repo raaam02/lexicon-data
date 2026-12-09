@@ -1,0 +1,1290 @@
+[
+  {
+    "id": "vocab-0007",
+    "type": "vocabulary",
+    "word": "Frugal",
+    "hindiMeaning": "मितव्ययी / किफायती",
+    "partOfSpeech": "adjective",
+    "pronunciation": "FROO-gul",
+    "englishMeaning": "Sparing or economical regarding money or food.",
+    "synonyms": [
+      "thrifty",
+      "economical",
+      "prudent"
+    ],
+    "antonyms": [
+      "lavish",
+      "wasteful"
+    ],
+    "examples": [
+      "Bootstrap startups survive through frugal operations.",
+      "Her frugal habits enabled early retirement."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "beginner",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "beginner"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0041",
+    "type": "vocabulary",
+    "word": "Facetious",
+    "hindiMeaning": "हंसोड़ / अशिष्ट मजाक करने वाला",
+    "partOfSpeech": "adjective",
+    "pronunciation": "fuh-SEE-shuhs",
+    "englishMeaning": "Treating serious issues with deliberately inappropriate humor.",
+    "synonyms": [
+      "flippant",
+      "glib",
+      "jocular"
+    ],
+    "antonyms": [
+      "serious",
+      "grave"
+    ],
+    "examples": [
+      "His facetious remarks during the board inquiry backfired.",
+      "Do not be facetious when reviewing safety failures."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0049",
+    "type": "vocabulary",
+    "word": "Fervent",
+    "hindiMeaning": "उत्साही / प्रबल",
+    "partOfSpeech": "adjective",
+    "pronunciation": "FER-vuhnt",
+    "englishMeaning": "Having or displaying a passionate intensity.",
+    "synonyms": [
+      "impassioned",
+      "ardent",
+      "vehement"
+    ],
+    "antonyms": [
+      "apathetic",
+      "indifferent"
+    ],
+    "examples": [
+      "She made a fervent appeal for clean water access.",
+      "Fervent supporters cheered the policy reform."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0063",
+    "type": "vocabulary",
+    "word": "Fortuitous",
+    "hindiMeaning": "आकस्मिक / भाग्यशाली",
+    "partOfSpeech": "adjective",
+    "pronunciation": "for-TOO-ih-tuhs",
+    "englishMeaning": "Happening by accident or chance rather than design; lucky.",
+    "synonyms": [
+      "chance",
+      "accidental",
+      "serendipitous"
+    ],
+    "antonyms": [
+      "intentional",
+      "planned"
+    ],
+    "examples": [
+      "The serendipitous patent discovery was entirely fortuitous.",
+      "A fortuitous meeting at the seminar led to a joint venture."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0072",
+    "type": "vocabulary",
+    "word": "Fastidious",
+    "hindiMeaning": "नकचढ़ा / अतिसावधान",
+    "partOfSpeech": "adjective",
+    "pronunciation": "fa-STID-ee-uhs",
+    "englishMeaning": "Very attentive to detail; hard to please.",
+    "synonyms": [
+      "scrupulous",
+      "meticulous",
+      "finicky"
+    ],
+    "antonyms": [
+      "careless",
+      "sloppy"
+    ],
+    "examples": [
+      "Her fastidious inspection prevented quality flaws.",
+      "He was fastidious about grammatical precision."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0103",
+    "type": "vocabulary",
+    "word": "Flippant",
+    "hindiMeaning": "अशिष्ट / अगंभीर",
+    "partOfSpeech": "adjective",
+    "pronunciation": "FLIP-uhnt",
+    "englishMeaning": "Not showing a serious or respectful attitude.",
+    "synonyms": [
+      "glib",
+      "frivolous",
+      "facetious"
+    ],
+    "antonyms": [
+      "respectful",
+      "reverent"
+    ],
+    "examples": [
+      "His flippant attitude during safety audits infuriated regulators.",
+      "A flippant answer in an admissions interview will eliminate any candidate."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-016",
+    "type": "vocabulary",
+    "word": "Foment",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "भड़काना",
+    "englishMeaning": "Stir up opposition, unrest or discord.",
+    "synonyms": [
+      "instigate"
+    ],
+    "antonyms": [
+      "pacify"
+    ],
+    "examples": [
+      "Fabricated notices were circulated to foment unrest.",
+      "The speaker used local grievances to foment hostility."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-foster",
+    "type": "vocabulary",
+    "word": "Foster",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बढ़ावा देना",
+    "englishMeaning": "Help something develop or grow.",
+    "synonyms": [
+      "nurture",
+      "encourage"
+    ],
+    "antonyms": [
+      "stifle",
+      "hinder"
+    ],
+    "examples": [
+      "foster cooperation among neighbours",
+      "foster a habit of reading"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fabricate",
+    "type": "vocabulary",
+    "word": "Fabricate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "गढ़ना",
+    "englishMeaning": "Invent false information.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "fabricate a witness statement",
+      "fabricate an excuse for lateness"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-facile",
+    "type": "vocabulary",
+    "word": "Facile",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सतही",
+    "englishMeaning": "Achieved or expressed with superficial ease.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a facile dismissal of criticism",
+      "offer a facile solution"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-facilitate",
+    "type": "vocabulary",
+    "word": "Facilitate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "सुगम बनाना",
+    "englishMeaning": "Make a process easier.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "facilitate dialogue between rivals",
+      "facilitate payment through a portal"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-faction",
+    "type": "vocabulary",
+    "word": "Faction",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "गुट",
+    "englishMeaning": "A group with distinct interests within a larger body.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "unite a divided faction",
+      "a faction within the ruling party"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fallacious",
+    "type": "vocabulary",
+    "word": "Fallacious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "भ्रामक",
+    "englishMeaning": "Based on faulty reasoning.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a fallacious inference",
+      "reject a fallacious comparison"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-falter",
+    "type": "vocabulary",
+    "word": "Falter",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "लड़खड़ाना",
+    "englishMeaning": "Lose strength or confidence.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "falter during a speech",
+      "falter under intense questioning"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fanatical",
+    "type": "vocabulary",
+    "word": "Fanatical",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "कट्टर",
+    "englishMeaning": "Showing extreme and uncritical zeal.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "fanatical devotion to a leader",
+      "a fanatical opponent of compromise"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-farcical",
+    "type": "vocabulary",
+    "word": "Farcical",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "हास्यास्पद",
+    "englishMeaning": "Absurdly and ludicrously ineffective.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a farcical election process",
+      "a farcical attempt at secrecy"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fatalistic",
+    "type": "vocabulary",
+    "word": "Fatalistic",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "भाग्यवादी",
+    "englishMeaning": "Assuming events are predetermined and cannot be changed.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a fatalistic attitude toward illness",
+      "reject a fatalistic view of poverty"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fatuous",
+    "type": "vocabulary",
+    "word": "Fatuous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "मूर्खतापूर्ण",
+    "englishMeaning": "Foolish and self-satisfied.",
+    "synonyms": [
+      "foolish",
+      "asinine"
+    ],
+    "antonyms": [
+      "sensible"
+    ],
+    "examples": [
+      "a fatuous remark about poverty",
+      "dismiss the promise as fatuous"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fawn",
+    "type": "vocabulary",
+    "word": "Fawn",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "खुशामद करना",
+    "englishMeaning": "Show servile attention to gain favour.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "fawn over a wealthy patron",
+      "fawn on influential guests"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fealty",
+    "type": "vocabulary",
+    "word": "Fealty",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "स्वामिभक्ति",
+    "englishMeaning": "Pledged loyalty to a superior or ruler.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "swear fealty to the crown",
+      "demand fealty from the vassals"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-feasible",
+    "type": "vocabulary",
+    "word": "Feasible",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "व्यवहार्य",
+    "englishMeaning": "Practical and possible to carry out.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a feasible plan for expansion",
+      "assess whether repairs are feasible"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-feckless",
+    "type": "vocabulary",
+    "word": "Feckless",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "ग़ैरज़िम्मेदार",
+    "englishMeaning": "Irresponsible or ineffective.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a feckless trustee",
+      "a feckless response to repeated warnings"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-feign",
+    "type": "vocabulary",
+    "word": "Feign",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बहाना करना",
+    "englishMeaning": "Pretend to have a feeling or condition.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "feign surprise at the news",
+      "feign illness to avoid a meeting"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-felicitous",
+    "type": "vocabulary",
+    "word": "Felicitous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सटीक और सुखद",
+    "englishMeaning": "Especially appropriate or well chosen.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a felicitous turn of phrase",
+      "find a felicitous title for the essay"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fester",
+    "type": "vocabulary",
+    "word": "Fester",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "और बिगड़ना",
+    "englishMeaning": "Grow worse because it remains unresolved.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "allow resentment to fester",
+      "let a grievance fester for months"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fetter",
+    "type": "vocabulary",
+    "word": "Fetter",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बेड़ियाँ डालना",
+    "englishMeaning": "Restrict someone's freedom to act.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "fetter a judge's discretion",
+      "fetter growth with needless rules"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fiasco",
+    "type": "vocabulary",
+    "word": "Fiasco",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "बड़ी विफलता",
+    "englishMeaning": "A complete and embarrassing failure.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a fiasco at the launch",
+      "turn the opening into a fiasco"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fickle",
+    "type": "vocabulary",
+    "word": "Fickle",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "चंचल",
+    "englishMeaning": "Changing loyalties or preferences frequently.",
+    "synonyms": [
+      "inconstant",
+      "capricious"
+    ],
+    "antonyms": [
+      "steadfast"
+    ],
+    "examples": [
+      "fickle consumers",
+      "a fickle supporter of the club"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fidelity",
+    "type": "vocabulary",
+    "word": "Fidelity",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "निष्ठा",
+    "englishMeaning": "Faithfulness to a person or commitment.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "fidelity to a promise",
+      "reward fidelity to the organisation"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-filibuster",
+    "type": "vocabulary",
+    "word": "Filibuster",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बहस खींचकर रोकना",
+    "englishMeaning": "Delay a legislative vote by prolonging debate.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "filibuster a finance bill",
+      "filibuster until the session closes"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-flagrant",
+    "type": "vocabulary",
+    "word": "Flagrant",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "खुला और गंभीर",
+    "englishMeaning": "Shockingly obvious in its wrongness.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a flagrant breach of trust",
+      "flagrant violations of labour law"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-flamboyant",
+    "type": "vocabulary",
+    "word": "Flamboyant",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "दिखावटी और रंगीन",
+    "englishMeaning": "Strikingly bold in appearance or behaviour.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a flamboyant costume",
+      "a flamboyant stage entrance"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fledgling",
+    "type": "vocabulary",
+    "word": "Fledgling",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "नौसिखिया",
+    "englishMeaning": "A person or organisation just starting out.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a fledgling in local journalism",
+      "support a fledgling in the publishing trade"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-flout",
+    "type": "vocabulary",
+    "word": "Flout",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "खुला उल्लंघन करना",
+    "englishMeaning": "Openly disregard a rule or convention.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "flout safety regulations",
+      "flout a curfew"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-forbearance",
+    "type": "vocabulary",
+    "word": "Forbearance",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "धैर्यपूर्ण संयम",
+    "englishMeaning": "Patient self-restraint under provocation.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "show forbearance toward an irritable guest",
+      "respond to criticism with forbearance"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-foreboding",
+    "type": "vocabulary",
+    "word": "Foreboding",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "अनिष्ट की आशंका",
+    "englishMeaning": "A feeling that something bad will happen.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a sense of foreboding before the verdict",
+      "the foreboding produced by distant sirens"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-forestall",
+    "type": "vocabulary",
+    "word": "Forestall",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "पहले से रोकना",
+    "englishMeaning": "Prevent something by taking action beforehand.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "forestall a dispute through a meeting",
+      "forestall further losses by closing the site"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-forfeit",
+    "type": "vocabulary",
+    "word": "Forfeit",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "गँवा देना",
+    "englishMeaning": "Lose a right or possession as a penalty.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "forfeit a deposit",
+      "forfeit eligibility after breaking the rules"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-formidable",
+    "type": "vocabulary",
+    "word": "Formidable",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "दुर्जेय",
+    "englishMeaning": "Inspiring respect or fear because of strength or difficulty.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a formidable opponent",
+      "face a formidable language barrier"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-forsake",
+    "type": "vocabulary",
+    "word": "Forsake",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "त्याग देना",
+    "englishMeaning": "Abandon someone or something formerly valued.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "forsake an old allegiance",
+      "forsake the comforts of city life"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-forthright",
+    "type": "vocabulary",
+    "word": "Forthright",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "स्पष्टवादी",
+    "englishMeaning": "Direct and frank in speech.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a forthright answer",
+      "be forthright about delays"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fortify",
+    "type": "vocabulary",
+    "word": "Fortify",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "सुदृढ़ करना",
+    "englishMeaning": "Strengthen against attack or strain.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "fortify the coastal wall",
+      "fortify a team against disruption"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fractious",
+    "type": "vocabulary",
+    "word": "Fractious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "झगड़ालू और बेकाबू",
+    "englishMeaning": "Irritable and difficult to manage.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a fractious coalition",
+      "calm a fractious queue"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-fraught",
+    "type": "vocabulary",
+    "word": "Fraught",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "तनावपूर्ण",
+    "englishMeaning": "Filled with worry or danger.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a fraught discussion over pay",
+      "an expedition fraught with risk"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-furtive",
+    "type": "vocabulary",
+    "word": "Furtive",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "छिपा हुआ",
+    "englishMeaning": "Secretive to avoid being noticed.",
+    "synonyms": [
+      "sly",
+      "stealthy"
+    ],
+    "antonyms": [
+      "open"
+    ],
+    "examples": [
+      "a furtive glance",
+      "make a furtive attempt to leave"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-futile",
+    "type": "vocabulary",
+    "word": "Futile",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "व्यर्थ",
+    "englishMeaning": "Incapable of producing the intended result.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a futile appeal",
+      "make a futile effort to start the engine"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  }
+]

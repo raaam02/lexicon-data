@@ -1,0 +1,88 @@
+[
+  {
+    "id": "vocab-0021",
+    "type": "vocabulary",
+    "word": "Yield",
+    "hindiMeaning": "उपज / झुकना / प्रदान करना",
+    "partOfSpeech": "verb",
+    "pronunciation": "YEELD",
+    "englishMeaning": "Produce or supply a result, crop, or return.",
+    "synonyms": [
+      "produce",
+      "provide",
+      "generate"
+    ],
+    "antonyms": [],
+    "examples": [
+      "Careful analysis can yield an unexpected insight.",
+      "The pilot project yielded enough evidence to justify a larger trial."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "beginner",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "verb",
+      "beginner"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-yearn",
+    "type": "vocabulary",
+    "word": "Yearn",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "तरसना",
+    "englishMeaning": "Long intensely for something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "yearn for news of home",
+      "yearn to see the mountains again"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-yoke",
+    "type": "vocabulary",
+    "word": "Yoke",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "जोतना या जोड़ना",
+    "englishMeaning": "Join or bind together.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "yoke two oxen to a plough",
+      "yoke an old system to a new platform"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  }
+]

@@ -1,0 +1,39 @@
+name: Publish lexicon
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publish-lexicon
+  cancel-in-progress: false
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish validated chunks
+        run: |
+          set -euo pipefail
+          git fetch origin main
+          if [ "$(git rev-parse FETCH_HEAD)" != "$GITHUB_SHA" ]; then
+            exit 0
+          fi
+          output="$RUNNER_TEMP/published"
+          if git ls-remote --exit-code --heads origin published; then
+            git fetch origin published
+            git worktree add --detach "$output" FETCH_HEAD
+          else
+            mkdir -p "$output"
+            git -C "$output" init -b published
+          fi
+          python3 scripts/catalog.py --publish "$output"
+          git -C "$output" add manifest.json lexicon
+          if git -C "$output" diff --cached --quiet; then
+            exit 0
+          fi
+          git -C "$output" -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'data(lexicon): publish catalog'
+          git -C "$output" push "$GITHUB_WORKSPACE" HEAD:refs/heads/lexicon-publication
+          git push origin refs/heads/lexicon-publication:refs/heads/published

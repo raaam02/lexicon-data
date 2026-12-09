@@ -1,0 +1,169 @@
+[
+  {
+    "id": "vocab-0017",
+    "type": "vocabulary",
+    "word": "Kindle",
+    "hindiMeaning": "सुलगाना / प्रेरित करना",
+    "partOfSpeech": "verb",
+    "pronunciation": "KIN-dul",
+    "englishMeaning": "Arouse or inspire an emotion or feeling.",
+    "synonyms": [
+      "ignite",
+      "stimulate",
+      "awaken"
+    ],
+    "antonyms": [
+      "extinguish",
+      "quench"
+    ],
+    "examples": [
+      "The guest lecture kindled her interest in behavioral economics.",
+      "Historical films can kindle curiosity about ancient cultures."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "beginner",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "verb",
+      "beginner"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ken",
+    "type": "vocabulary",
+    "word": "Ken",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "समझ की सीमा",
+    "englishMeaning": "The range of one's knowledge or understanding.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a matter beyond my ken",
+      "bring the subject within a student's ken"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-kindred",
+    "type": "vocabulary",
+    "word": "Kindred",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "समान प्रकृति का",
+    "englishMeaning": "Similar in character or origin.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "kindred interests in music",
+      "kindred dialects of a language"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-knack",
+    "type": "vocabulary",
+    "word": "Knack",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "हुनर",
+    "englishMeaning": "A natural or acquired skill for doing something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a knack for remembering names",
+      "develop a knack for repairing radios"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-knell",
+    "type": "vocabulary",
+    "word": "Knell",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "मृत्युघंटी",
+    "englishMeaning": "A sound or sign announcing an ending.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "sound the knell for an old industry",
+      "hear the slow knell of a funeral bell"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-kudos",
+    "type": "vocabulary",
+    "word": "Kudos",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "सराहना",
+    "englishMeaning": "Praise or recognition for an achievement.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "earn kudos for careful research",
+      "get kudos from the review panel"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  }
+]

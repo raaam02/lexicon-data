@@ -1,0 +1,560 @@
+[
+  {
+    "id": "vocab-0054",
+    "type": "vocabulary",
+    "word": "Tenable",
+    "hindiMeaning": "तर्कसंगत / रक्षा योग्य",
+    "partOfSpeech": "adjective",
+    "pronunciation": "TEN-uh-bul",
+    "englishMeaning": "Able to be maintained or defended against attack or objection.",
+    "synonyms": [
+      "defensible",
+      "sustainable",
+      "plausible"
+    ],
+    "antonyms": [
+      "untenable",
+      "indefensible"
+    ],
+    "examples": [
+      "Without revenue, the firm's burn rate was not tenable.",
+      "The scientist put forward a tenable hypothesis."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0068",
+    "type": "vocabulary",
+    "word": "Tenuous",
+    "hindiMeaning": "कमजोर / पतला",
+    "partOfSpeech": "adjective",
+    "pronunciation": "TEN-yoo-uhs",
+    "englishMeaning": "Very weak or slight; insubstantial.",
+    "synonyms": [
+      "slight",
+      "flimsy",
+      "fragile"
+    ],
+    "antonyms": [
+      "strong",
+      "robust"
+    ],
+    "examples": [
+      "The startup held only a tenuous grip on its early enterprise clients.",
+      "His argument rested on tenuous statistical correlations."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0086",
+    "type": "vocabulary",
+    "word": "Taciturn",
+    "hindiMeaning": "शांत / अल्पभाषी",
+    "partOfSpeech": "adjective",
+    "pronunciation": "TAS-ih-tern",
+    "englishMeaning": "Reserved or uncommunicative in speech; saying little.",
+    "synonyms": [
+      "reticent",
+      "quiet",
+      "uncommunicative"
+    ],
+    "antonyms": [
+      "talkative",
+      "loquacious"
+    ],
+    "examples": [
+      "The detective was a taciturn man who observed carefully.",
+      "Despite high tension, he remained taciturn."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-029",
+    "type": "vocabulary",
+    "word": "Thwart",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "विफल करना",
+    "englishMeaning": "Prevent someone from carrying out an intention.",
+    "synonyms": [
+      "frustrate"
+    ],
+    "antonyms": [
+      "assist"
+    ],
+    "examples": [
+      "Dense fog thwarted the attempt to land before noon.",
+      "An expired permit thwarted the plan to reopen on Monday."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-050",
+    "type": "vocabulary",
+    "word": "Tributary",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "सहायक नदी",
+    "englishMeaning": "A stream or river that flows into a larger one.",
+    "synonyms": [
+      "feeder stream"
+    ],
+    "antonyms": [
+      "distributary"
+    ],
+    "examples": [
+      "Floodwater from the tributary reached the main river by noon.",
+      "The team sampled a tributary upstream of the town."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-065",
+    "type": "vocabulary",
+    "word": "Tractable",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सुगम",
+    "englishMeaning": "Capable of being handled, guided or solved.",
+    "synonyms": [
+      "manageable"
+    ],
+    "antonyms": [
+      "intractable"
+    ],
+    "examples": [
+      "Separating large orders made the scheduling problem tractable.",
+      "A seemingly tractable dispute grew more complex after new parties joined."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-truculent",
+    "type": "vocabulary",
+    "word": "Truculent",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "झगड़ालू",
+    "englishMeaning": "Eager to argue or fight.",
+    "synonyms": [
+      "belligerent",
+      "combative"
+    ],
+    "antonyms": [
+      "peaceable",
+      "conciliatory"
+    ],
+    "examples": [
+      "a truculent negotiator",
+      "a truculent reply to a routine question"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-temerity",
+    "type": "vocabulary",
+    "word": "Temerity",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "दुस्साहस",
+    "englishMeaning": "Boldness that shows a disregard for danger or propriety.",
+    "synonyms": [
+      "audacity",
+      "effrontery"
+    ],
+    "antonyms": [
+      "timidity"
+    ],
+    "examples": [
+      "have the temerity to interrupt the judge",
+      "question the temerity of the gamble"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-tacit",
+    "type": "vocabulary",
+    "word": "Tacit",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "मौन रूप से समझा गया",
+    "englishMeaning": "Understood without being directly stated.",
+    "synonyms": [
+      "implicit",
+      "unspoken"
+    ],
+    "antonyms": [
+      "explicit"
+    ],
+    "examples": [
+      "tacit permission to leave",
+      "a tacit agreement to keep the information private"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-tangible",
+    "type": "vocabulary",
+    "word": "Tangible",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "मूर्त या ठोस",
+    "englishMeaning": "Real enough to be touched or clearly measured.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "tangible benefits from the policy",
+      "tangible evidence of repairs"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-tantamount",
+    "type": "vocabulary",
+    "word": "Tantamount",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "के बराबर",
+    "englishMeaning": "Equivalent in effect to something else.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a demand tantamount to refusal",
+      "silence tantamount to consent"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-tawdry",
+    "type": "vocabulary",
+    "word": "Tawdry",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "भड़कीला पर घटिया",
+    "englishMeaning": "Showy but cheap or of poor quality.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "tawdry decorations",
+      "a tawdry imitation of luxury"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-tendentious",
+    "type": "vocabulary",
+    "word": "Tendentious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "पक्षपातपूर्ण",
+    "englishMeaning": "Promoting a particular viewpoint in a biased way.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a tendentious summary of the hearing",
+      "challenge a tendentious reading of the evidence"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-tirade",
+    "type": "vocabulary",
+    "word": "Tirade",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "क्रोधपूर्ण लंबा भाषण",
+    "englishMeaning": "A prolonged angry outburst.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deliver a tirade about parking",
+      "endure a tirade from an angry customer"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-torpor",
+    "type": "vocabulary",
+    "word": "Torpor",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "सुस्ती",
+    "englishMeaning": "A state of physical or mental inactivity.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "slip into torpor after lunch",
+      "seasonal torpor in a small mammal"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-tortuous",
+    "type": "vocabulary",
+    "word": "Tortuous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "टेढ़ा-मेढ़ा या जटिल",
+    "englishMeaning": "Full of twists or excessively complicated.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a tortuous mountain road",
+      "a tortuous reasoning process"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-transient",
+    "type": "vocabulary",
+    "word": "Transient",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अस्थायी",
+    "englishMeaning": "Lasting only for a short time.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a transient rise in demand",
+      "transient discomfort after a long journey"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-trepidation",
+    "type": "vocabulary",
+    "word": "Trepidation",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "घबराहट",
+    "englishMeaning": "Fear about what may happen.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "approach the interview with trepidation",
+      "feel trepidation before the crossing"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-turgid",
+    "type": "vocabulary",
+    "word": "Turgid",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "भारी-भरकम और जटिल",
+    "englishMeaning": "Needlessly inflated and difficult to follow.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "turgid prose in a policy report",
+      "cut a turgid paragraph"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  }
+]

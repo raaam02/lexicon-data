@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+tree=$(mktemp -d)
+trap 'rm -rf "$tree"' EXIT
+git checkout-index --all --prefix="$tree/"
+cd "$tree"
+if command -v python3 >/dev/null 2>&1 && python3 --version >/dev/null 2>&1; then
+  python3 scripts/catalog.py
+else
+  python scripts/catalog.py
+fi

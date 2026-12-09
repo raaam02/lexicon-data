@@ -1,0 +1,3210 @@
+[
+  {
+    "id": "vocab-0003",
+    "type": "vocabulary",
+    "word": "Enhance",
+    "hindiMeaning": "बढ़ाना / सुधारना",
+    "partOfSpeech": "verb",
+    "pronunciation": "en-HANS",
+    "englishMeaning": "Intensify, increase, or further improve quality.",
+    "synonyms": [
+      "augment",
+      "boost",
+      "elevate"
+    ],
+    "antonyms": [
+      "diminish",
+      "impair"
+    ],
+    "examples": [
+      "Cross-training helps enhance workforce agility.",
+      "The new analytics tool enhanced reporting precision."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "beginner",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "verb",
+      "beginner"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0032",
+    "type": "vocabulary",
+    "word": "Exacerbate",
+    "hindiMeaning": "बिगाड़ना / बदतर करना",
+    "partOfSpeech": "verb",
+    "pronunciation": "eg-ZAS-er-bayt",
+    "englishMeaning": "Make a bad situation or feeling worse.",
+    "synonyms": [
+      "worsen",
+      "aggravate",
+      "compound"
+    ],
+    "antonyms": [
+      "alleviate",
+      "soothe"
+    ],
+    "examples": [
+      "Budget cuts will exacerbate the product delay.",
+      "Supply bottlenecks exacerbated urban inflation."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "verb",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0035",
+    "type": "vocabulary",
+    "word": "Equivocal",
+    "hindiMeaning": "संदेहास्पद / गोलमोल / अस्पष्ट",
+    "partOfSpeech": "adjective",
+    "pronunciation": "ih-KWIV-uh-kul",
+    "englishMeaning": "Open to more than one interpretation; uncertain.",
+    "synonyms": [
+      "ambiguous",
+      "noncommittal",
+      "evasive"
+    ],
+    "antonyms": [
+      "unequivocal",
+      "clear"
+    ],
+    "examples": [
+      "The minister gave an equivocal response on tariffs.",
+      "Clinical trials yielded equivocal efficacy results."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0057",
+    "type": "vocabulary",
+    "word": "Exuberant",
+    "hindiMeaning": "उत्साहपूर्ण / प्रफुल्लित",
+    "partOfSpeech": "adjective",
+    "pronunciation": "eg-ZOO-ber-uhnt",
+    "englishMeaning": "Filled with or characterized by a lively energy and excitement.",
+    "synonyms": [
+      "ebullient",
+      "vivacious",
+      "exhilarated"
+    ],
+    "antonyms": [
+      "gloomy",
+      "morose"
+    ],
+    "examples": [
+      "The winning team celebrated with exuberant cheers.",
+      "Exuberant market sentiment pushed equities to record highs."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0071",
+    "type": "vocabulary",
+    "word": "Ephemeral",
+    "hindiMeaning": "अल्पकालिक / क्षणिक",
+    "partOfSpeech": "adjective",
+    "pronunciation": "ih-FEM-er-ul",
+    "englishMeaning": "Lasting for a very short time.",
+    "synonyms": [
+      "transient",
+      "fleeting",
+      "short-lived"
+    ],
+    "antonyms": [
+      "permanent",
+      "enduring"
+    ],
+    "examples": [
+      "Social media fame is often ephemeral and fleeting.",
+      "Market fads are ephemeral, but core principles last."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0073",
+    "type": "vocabulary",
+    "word": "Esoteric",
+    "hindiMeaning": "गूढ़ / केवल विशेषज्ञों के लिए",
+    "partOfSpeech": "adjective",
+    "pronunciation": "es-oh-TAIR-ik",
+    "englishMeaning": "Understood by only a small specialized group.",
+    "synonyms": [
+      "abstruse",
+      "arcane",
+      "recondite"
+    ],
+    "antonyms": [
+      "widely understood",
+      "accessible"
+    ],
+    "examples": [
+      "Quantum cryptography remains an esoteric domain.",
+      "The legal dispute turned on an esoteric tax statute."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0088",
+    "type": "vocabulary",
+    "word": "Equanimity",
+    "hindiMeaning": "धैर्य / समभाव",
+    "partOfSpeech": "noun",
+    "pronunciation": "ek-wuh-NIM-ih-tee",
+    "englishMeaning": "Mental calmness and evenness of temper.",
+    "synonyms": [
+      "composure",
+      "poise",
+      "serenity"
+    ],
+    "antonyms": [
+      "agitation",
+      "anxiety"
+    ],
+    "examples": [
+      "The captain handled the crisis with admirable equanimity.",
+      "Meditation cultivates equanimity amidst chaotic workdays."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "noun",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0092",
+    "type": "vocabulary",
+    "word": "Enervate",
+    "hindiMeaning": "कमजोर करना",
+    "partOfSpeech": "verb",
+    "pronunciation": "EN-er-vayt",
+    "englishMeaning": "Cause someone to feel drained of energy or vitality.",
+    "synonyms": [
+      "weaken",
+      "exhaust",
+      "debilitate"
+    ],
+    "antonyms": [
+      "invigorate",
+      "energize"
+    ],
+    "examples": [
+      "Protracted union disputes enervated the company's innovation speed.",
+      "Extreme tropical heat can quickly enervate field researchers."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "verb",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0102",
+    "type": "vocabulary",
+    "word": "Ebullient",
+    "hindiMeaning": "उत्साही / प्रफुल्लित",
+    "partOfSpeech": "adjective",
+    "pronunciation": "ih-BOOL-yuhnt",
+    "englishMeaning": "Cheerful and full of energy.",
+    "synonyms": [
+      "exuberant",
+      "buoyant",
+      "joyful"
+    ],
+    "antonyms": [
+      "depressed",
+      "morose"
+    ],
+    "examples": [
+      "The ebullient crowd greeted the victorious athletic delegation.",
+      "Her ebullient leadership infused the struggling lab with fresh optimism."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0128",
+    "type": "vocabulary",
+    "word": "Eloquent",
+    "hindiMeaning": "सुवक्ता / प्रभावशाली",
+    "partOfSpeech": "adjective",
+    "pronunciation": "EL-uh-kwuhnt",
+    "englishMeaning": "Fluent or persuasive in speaking or writing.",
+    "synonyms": [
+      "articulate",
+      "expressive",
+      "fluent"
+    ],
+    "antonyms": [
+      "inarticulate",
+      "halting"
+    ],
+    "examples": [
+      "The founder delivered an eloquent pitch that secured funding.",
+      "Her eloquent prose captured the struggles of rural artisans."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "beginner",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "root-words",
+      "adjective",
+      "beginner"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-012",
+    "type": "vocabulary",
+    "word": "Elicit",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "प्राप्त करना",
+    "englishMeaning": "Draw out a response or information.",
+    "synonyms": [
+      "evoke"
+    ],
+    "antonyms": [
+      "suppress"
+    ],
+    "examples": [
+      "The interviewer posed a follow-up to elicit a specific example.",
+      "The proposal elicited sharply different responses across branches."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-013",
+    "type": "vocabulary",
+    "word": "Embolden",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "साहस देना",
+    "englishMeaning": "Give someone greater courage or confidence.",
+    "synonyms": [
+      "encourage"
+    ],
+    "antonyms": [
+      "intimidate"
+    ],
+    "examples": [
+      "The successful appeal emboldened other tenants to complain.",
+      "The trial results emboldened the board to approve a wider rollout."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-014",
+    "type": "vocabulary",
+    "word": "Engender",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "उत्पन्न करना",
+    "englishMeaning": "Cause a feeling or condition to arise.",
+    "synonyms": [
+      "generate"
+    ],
+    "antonyms": [
+      "prevent"
+    ],
+    "examples": [
+      "Inconsistent enforcement can engender distrust.",
+      "The open hearings engendered a sense of shared responsibility."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-015",
+    "type": "vocabulary",
+    "word": "Entrench",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "दृढ़ करना",
+    "englishMeaning": "Establish something so firmly that it is difficult to change.",
+    "synonyms": [
+      "embed"
+    ],
+    "antonyms": [
+      "dislodge"
+    ],
+    "examples": [
+      "The subsidy entrenched existing patterns of land use.",
+      "Recruiting from the same schools can entrench an institutional bias."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-058",
+    "type": "vocabulary",
+    "word": "Eclectic",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "विविध स्रोतों से चुना हुआ",
+    "englishMeaning": "Drawn from a wide range of sources or styles.",
+    "synonyms": [
+      "varied"
+    ],
+    "antonyms": [
+      "uniform"
+    ],
+    "examples": [
+      "The collection reflects the curator’s eclectic taste.",
+      "The syllabus offers an eclectic selection of essays."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-059",
+    "type": "vocabulary",
+    "word": "Egregious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अत्यंत गंभीर",
+    "englishMeaning": "Outstandingly bad or serious.",
+    "synonyms": [
+      "flagrant"
+    ],
+    "antonyms": [
+      "minor"
+    ],
+    "examples": [
+      "The most egregious error reversed the comparison groups.",
+      "One egregious breach led to cancellation of the contract."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-060",
+    "type": "vocabulary",
+    "word": "Exigent",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "तात्कालिक",
+    "englishMeaning": "Demanding immediate attention.",
+    "synonyms": [
+      "urgent"
+    ],
+    "antonyms": [
+      "nonurgent"
+    ],
+    "examples": [
+      "Exigent circumstances justified a temporary payment procedure.",
+      "The department kept a small reserve for exigent repairs."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-061",
+    "type": "vocabulary",
+    "word": "Exhaustive",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "संपूर्ण",
+    "englishMeaning": "Covering every relevant detail or possibility.",
+    "synonyms": [
+      "comprehensive"
+    ],
+    "antonyms": [
+      "selective"
+    ],
+    "examples": [
+      "An exhaustive search revealed no earlier version of the plan.",
+      "The appendix contains an exhaustive list of rejected bids."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-earnest",
+    "type": "vocabulary",
+    "word": "Earnest",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "गंभीर और निष्ठावान",
+    "englishMeaning": "Sincere and serious in intention.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an earnest appeal for help",
+      "make an earnest effort to improve"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ebb",
+    "type": "vocabulary",
+    "word": "Ebb",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "धीरे-धीरे कम होना",
+    "englishMeaning": "Recede or gradually lessen.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "watch the tide ebb",
+      "feel enthusiasm ebb after repeated delays"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-eccentric",
+    "type": "vocabulary",
+    "word": "Eccentric",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सनकी",
+    "englishMeaning": "Unconventional in behaviour or taste.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an eccentric inventor",
+      "an eccentric habit of reading upside down"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-edict",
+    "type": "vocabulary",
+    "word": "Edict",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "राजादेश",
+    "englishMeaning": "An official order issued by authority.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "issue an edict on taxation",
+      "rescind a royal edict"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-efface",
+    "type": "vocabulary",
+    "word": "Efface",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "मिटा देना",
+    "englishMeaning": "Wipe out or make indistinct.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "efface an inscription from stone",
+      "efface the traces of an older design"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-effectual",
+    "type": "vocabulary",
+    "word": "Effectual",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "कारगर",
+    "englishMeaning": "Producing the intended result.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an effectual remedy for a leak",
+      "an effectual response to absenteeism"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-effervescent",
+    "type": "vocabulary",
+    "word": "Effervescent",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "उत्साह से भरा",
+    "englishMeaning": "Vivacious and enthusiastic.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an effervescent presenter",
+      "an effervescent mood at the opening"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-effete",
+    "type": "vocabulary",
+    "word": "Effete",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "शक्तिहीन",
+    "englishMeaning": "Enfeebled or lacking vitality.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an effete ruling class",
+      "criticise the movement as effete"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-efficacy",
+    "type": "vocabulary",
+    "word": "Efficacy",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "प्रभावकारिता",
+    "englishMeaning": "Ability to produce an intended effect.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "test the efficacy of a treatment",
+      "question the efficacy of the deterrent"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-effrontery",
+    "type": "vocabulary",
+    "word": "Effrontery",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "निर्लज्ज दुस्साहस",
+    "englishMeaning": "Insolence that shows a lack of shame.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "have the effrontery to demand a reward",
+      "be stunned by his effrontery"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-effusive",
+    "type": "vocabulary",
+    "word": "Effusive",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "भावावेशपूर्ण",
+    "englishMeaning": "Expressing approval or emotion very freely.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an effusive welcome",
+      "effusive praise from the reviewer"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-egalitarian",
+    "type": "vocabulary",
+    "word": "Egalitarian",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "समतावादी",
+    "englishMeaning": "Favouring equal rights or opportunities.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an egalitarian admissions policy",
+      "an egalitarian outlook on education"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-elated",
+    "type": "vocabulary",
+    "word": "Elated",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अत्यंत प्रसन्न",
+    "englishMeaning": "Filled with joy at a success.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an elated team after promotion",
+      "feel elated at the news"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-elegy",
+    "type": "vocabulary",
+    "word": "Elegy",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "शोकगीत",
+    "englishMeaning": "A poem or song of lament, often for the dead.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "compose an elegy for a friend",
+      "read an elegy at the memorial"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-elide",
+    "type": "vocabulary",
+    "word": "Elide",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "छोड़ देना",
+    "englishMeaning": "Omit a sound, word, or distinction.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "elide a vowel in rapid speech",
+      "elide key differences in a summary"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-elucidate",
+    "type": "vocabulary",
+    "word": "Elucidate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "स्पष्ट करना",
+    "englishMeaning": "Make a difficult point clear.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "elucidate an obscure passage",
+      "elucidate the theory with a diagram"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-elude",
+    "type": "vocabulary",
+    "word": "Elude",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बच निकलना",
+    "englishMeaning": "Escape capture or understanding.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "elude a search party",
+      "let the answer elude the investigators"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-elusive",
+    "type": "vocabulary",
+    "word": "Elusive",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "पकड़ में मुश्किल",
+    "englishMeaning": "Difficult to find, attain, or understand.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an elusive species of bird",
+      "seek an elusive compromise"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-emaciated",
+    "type": "vocabulary",
+    "word": "Emaciated",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अत्यंत दुबला",
+    "englishMeaning": "Abnormally thin from hunger or illness.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an emaciated animal after neglect",
+      "an emaciated patient recovering slowly"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-emanate",
+    "type": "vocabulary",
+    "word": "Emanate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "निकलना",
+    "englishMeaning": "Originate from and spread outward.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "heat can emanate from the wall",
+      "instructions that emanate from headquarters"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-emancipate",
+    "type": "vocabulary",
+    "word": "Emancipate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "मुक्त करना",
+    "englishMeaning": "Free someone from servitude or legal restrictions.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "emancipate enslaved workers",
+      "emancipate a group from legal subordination"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-embargo",
+    "type": "vocabulary",
+    "word": "Embargo",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "व्यापार निषेध",
+    "englishMeaning": "An official restriction on trade or release of information.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "impose an arms embargo",
+      "publish documents after the embargo lifts"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-embark",
+    "type": "vocabulary",
+    "word": "Embark",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "आरंभ करना",
+    "englishMeaning": "Begin a substantial undertaking.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "embark on a long study",
+      "embark on a career in teaching"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-embezzle",
+    "type": "vocabulary",
+    "word": "Embezzle",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "गबन करना",
+    "englishMeaning": "Steal money entrusted to one's care.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "embezzle funds from a charity",
+      "embezzle client deposits"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-embellish",
+    "type": "vocabulary",
+    "word": "Embellish",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अलंकरण करना",
+    "englishMeaning": "Make something more elaborate with decoration or added details.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "embellish a doorway with carvings",
+      "embellish an anecdote for effect"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-embroil",
+    "type": "vocabulary",
+    "word": "Embroil",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "उलझा देना",
+    "englishMeaning": "Draw someone into a quarrel or difficulty.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "embroil the company in litigation",
+      "embroil a referee in a dispute"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-emend",
+    "type": "vocabulary",
+    "word": "Emend",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "पाठ-संशोधन करना",
+    "englishMeaning": "Correct errors in a written text.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "emend a corrupt line of verse",
+      "emend the manuscript from an earlier copy"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-eminent",
+    "type": "vocabulary",
+    "word": "Eminent",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "प्रतिष्ठित",
+    "englishMeaning": "Distinguished and widely respected.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an eminent historian",
+      "invite an eminent scientist"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-empirical",
+    "type": "vocabulary",
+    "word": "Empirical",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अनुभवजन्य",
+    "englishMeaning": "Based on observation or experiment.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "empirical evidence from fieldwork",
+      "conduct an empirical study of travel times"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-emulate",
+    "type": "vocabulary",
+    "word": "Emulate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बराबरी करने का प्रयास करना",
+    "englishMeaning": "Try to match someone's achievements or example.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "emulate a mentor's success",
+      "emulate a rival's efficient methods"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-enact",
+    "type": "vocabulary",
+    "word": "Enact",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अधिनियमित करना",
+    "englishMeaning": "Make a proposed measure into law.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "enact consumer protections",
+      "enact a new budget"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-enclave",
+    "type": "vocabulary",
+    "word": "Enclave",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "घिरा हुआ क्षेत्र",
+    "englishMeaning": "A distinct territory entirely surrounded by another.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a sovereign enclave within another country",
+      "negotiate access to an isolated enclave"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-encroach",
+    "type": "vocabulary",
+    "word": "Encroach",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अतिक्रमण करना",
+    "englishMeaning": "Gradually intrude on another's space or rights.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "encroach on protected forest",
+      "encroach on a neighbour's land"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-encumber",
+    "type": "vocabulary",
+    "word": "Encumber",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बोझ डालना",
+    "englishMeaning": "Burden something and make progress difficult.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "encumber a contract with vague conditions",
+      "encumber a climber with unnecessary gear"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-endemic",
+    "type": "vocabulary",
+    "word": "Endemic",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "स्थानिक",
+    "englishMeaning": "Regularly found in a particular area.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a disease endemic to the region",
+      "an endemic plant species"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-endorse",
+    "type": "vocabulary",
+    "word": "Endorse",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "समर्थन करना",
+    "englishMeaning": "Declare approval or backing publicly.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "endorse a candidate for office",
+      "endorse the committee's recommendations"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-endow",
+    "type": "vocabulary",
+    "word": "Endow",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "दान देकर स्थापित करना",
+    "englishMeaning": "Provide with a permanent source of funds.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "endow a university chair",
+      "endow a scholarship for rural students"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-enfranchise",
+    "type": "vocabulary",
+    "word": "Enfranchise",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "मताधिकार देना",
+    "englishMeaning": "Give people the right to vote.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "enfranchise previously excluded citizens",
+      "enfranchise residents through a constitutional amendment"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-engross",
+    "type": "vocabulary",
+    "word": "Engross",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "पूरी तरह ध्यान खींचना",
+    "englishMeaning": "Occupy someone's attention completely.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "engross children with a story",
+      "engross a reader until midnight"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-enigma",
+    "type": "vocabulary",
+    "word": "Enigma",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "पहेली",
+    "englishMeaning": "Something mysterious or hard to explain.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "remain an enigma to historians",
+      "solve an enigma in the records"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-enmity",
+    "type": "vocabulary",
+    "word": "Enmity",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "शत्रुता",
+    "englishMeaning": "Deep and lasting hostility.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "foster enmity between neighbours",
+      "end a period of mutual enmity"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ennui",
+    "type": "vocabulary",
+    "word": "Ennui",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "ऊब",
+    "englishMeaning": "Weariness arising from a lack of interest.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "feel ennui during idle afternoons",
+      "shake off ennui with a new pursuit"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ensconce",
+    "type": "vocabulary",
+    "word": "Ensconce",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "आराम से स्थापित करना",
+    "englishMeaning": "Settle someone securely or comfortably.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "ensconce a guest in a warm room",
+      "ensconce oneself in a reading chair"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-entail",
+    "type": "vocabulary",
+    "word": "Entail",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अनिवार्य रूप से शामिल करना",
+    "englishMeaning": "Involve something as a necessary consequence.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "entail substantial costs",
+      "entail waiting for a background check"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-enthral",
+    "type": "vocabulary",
+    "word": "Enthral",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "मंत्रमुग्ध करना",
+    "englishMeaning": "Capture someone's attention completely.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "enthral an audience with stories",
+      "enthral children with a puppet show"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-entice",
+    "type": "vocabulary",
+    "word": "Entice",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "लुभाना",
+    "englishMeaning": "Attract by offering a benefit or pleasure.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "entice shoppers with discounts",
+      "entice a bird with seeds"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-entreat",
+    "type": "vocabulary",
+    "word": "Entreat",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "विनती करना",
+    "englishMeaning": "Ask earnestly for something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "entreat a friend to reconsider",
+      "entreat officials for more time"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-enumerate",
+    "type": "vocabulary",
+    "word": "Enumerate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "क्रम से गिनाना",
+    "englishMeaning": "List items one by one.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "enumerate the reasons for refusal",
+      "enumerate every item in the inventory"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-envisage",
+    "type": "vocabulary",
+    "word": "Envisage",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "कल्पना करना",
+    "englishMeaning": "Form a mental picture of a future possibility.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "envisage a car-free centre",
+      "envisage a partnership between colleges"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-epicure",
+    "type": "vocabulary",
+    "word": "Epicure",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "उत्तम भोजन का पारखी",
+    "englishMeaning": "A person with refined taste in food and drink.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "impress an epicure with a seasonal menu",
+      "consult an epicure about cheeses"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-epilogue",
+    "type": "vocabulary",
+    "word": "Epilogue",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "उपसंहार",
+    "englishMeaning": "A concluding section after the main text or action.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "read the novel's epilogue",
+      "write an epilogue to explain later events"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-epiphany",
+    "type": "vocabulary",
+    "word": "Epiphany",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "अचानक अंतर्दृष्टि",
+    "englishMeaning": "A sudden and striking realisation.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "have an epiphany while reading",
+      "describe an epiphany about the nature of grief"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-epitaph",
+    "type": "vocabulary",
+    "word": "Epitaph",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "समाधिलेख",
+    "englishMeaning": "Words written in memory of a person who has died.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "engrave an epitaph on the stone",
+      "read a weathered epitaph"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-epithet",
+    "type": "vocabulary",
+    "word": "Epithet",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "विशेषणात्मक नाम",
+    "englishMeaning": "A descriptive term applied to a person or thing.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "earn the epithet of peacemaker",
+      "object to a hostile epithet"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-epitome",
+    "type": "vocabulary",
+    "word": "Epitome",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "सर्वोत्तम उदाहरण",
+    "englishMeaning": "A person or thing that perfectly exemplifies a quality.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "the epitome of courtesy",
+      "regard the design as the epitome of simplicity"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-equable",
+    "type": "vocabulary",
+    "word": "Equable",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "समभावी",
+    "englishMeaning": "Steady in mood and rarely irritable.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an equable temperament",
+      "remain equable through repeated interruptions"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-equitable",
+    "type": "vocabulary",
+    "word": "Equitable",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "न्यायसंगत",
+    "englishMeaning": "Fair and impartial.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an equitable division of costs",
+      "seek equitable access to treatment"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-equivocate",
+    "type": "vocabulary",
+    "word": "Equivocate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "गोलमोल बात करना",
+    "englishMeaning": "Speak ambiguously to avoid committing oneself.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "equivocate about the deadline",
+      "equivocate when pressed for a yes or no"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-erode",
+    "type": "vocabulary",
+    "word": "Erode",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "धीरे-धीरे घिसना",
+    "englishMeaning": "Gradually wear away or undermine.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "erode the riverbank",
+      "erode public confidence"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-erratic",
+    "type": "vocabulary",
+    "word": "Erratic",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अनियमित",
+    "englishMeaning": "Unpredictably variable.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an erratic supply of electricity",
+      "report erratic movements of the needle"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ersatz",
+    "type": "vocabulary",
+    "word": "Ersatz",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "नकली विकल्प",
+    "englishMeaning": "An inferior imitation or substitute.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an ersatz leather seat",
+      "serve an ersatz brand of coffee"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-erudite",
+    "type": "vocabulary",
+    "word": "Erudite",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "विद्वान",
+    "englishMeaning": "Showing extensive knowledge from study.",
+    "synonyms": [
+      "learned",
+      "scholarly"
+    ],
+    "antonyms": [
+      "unlearned"
+    ],
+    "examples": [
+      "an erudite commentary",
+      "invite an erudite speaker"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-eschew",
+    "type": "vocabulary",
+    "word": "Eschew",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "जानबूझकर बचना",
+    "englishMeaning": "Deliberately avoid or abstain from.",
+    "synonyms": [
+      "avoid",
+      "shun"
+    ],
+    "antonyms": [
+      "embrace"
+    ],
+    "examples": [
+      "eschew personal attacks",
+      "eschew luxury in favour of simplicity"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-espouse",
+    "type": "vocabulary",
+    "word": "Espouse",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अपनाना",
+    "englishMeaning": "Adopt and actively support a cause or idea.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "espouse nonviolence",
+      "espouse radical educational reforms"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-estrange",
+    "type": "vocabulary",
+    "word": "Estrange",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "संबंधों में दूरी लाना",
+    "englishMeaning": "Cause formerly close people to become distant.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "estrange close relatives over an inheritance",
+      "estrange former friends through suspicion"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ethereal",
+    "type": "vocabulary",
+    "word": "Ethereal",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अलौकिक और कोमल",
+    "englishMeaning": "Extremely delicate or seemingly unearthly.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "ethereal music in the hall",
+      "an ethereal glow above the valley"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ethos",
+    "type": "vocabulary",
+    "word": "Ethos",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "आचार-दृष्टि",
+    "englishMeaning": "The characteristic values of a group or culture.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an ethos of public service",
+      "preserve the cooperative ethos"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-eulogy",
+    "type": "vocabulary",
+    "word": "Eulogy",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "प्रशस्ति भाषण",
+    "englishMeaning": "A speech praising someone, often after death.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deliver a eulogy at a funeral",
+      "write a eulogy for a beloved teacher"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-euphemism",
+    "type": "vocabulary",
+    "word": "Euphemism",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "शिष्टोक्ति",
+    "englishMeaning": "A milder expression used in place of a harsh one.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "use a euphemism for dismissal",
+      "decode a euphemism in the announcement"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-euphony",
+    "type": "vocabulary",
+    "word": "Euphony",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "मधुर ध्वनि",
+    "englishMeaning": "A pleasing arrangement of sounds.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "the euphony of a verse",
+      "seek euphony in a line of poetry"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-evade",
+    "type": "vocabulary",
+    "word": "Evade",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बच निकलना",
+    "englishMeaning": "Escape or avoid something by skill or trickery.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "evade a difficult question",
+      "evade detection at the checkpoint"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-evanescent",
+    "type": "vocabulary",
+    "word": "Evanescent",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "क्षण में लुप्त होने वाला",
+    "englishMeaning": "Quickly fading or disappearing.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an evanescent glow at dawn",
+      "the evanescent beauty of a rainbow"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-evasive",
+    "type": "vocabulary",
+    "word": "Evasive",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "टालने वाला",
+    "englishMeaning": "Inclined to avoid answering directly.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an evasive response",
+      "remain evasive on costs"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-evince",
+    "type": "vocabulary",
+    "word": "Evince",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "स्पष्ट रूप से दिखाना",
+    "englishMeaning": "Show a quality or feeling clearly.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "evince interest in the proposal",
+      "evince no regret after the disclosure"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-evoke",
+    "type": "vocabulary",
+    "word": "Evoke",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "जगा देना",
+    "englishMeaning": "Bring a memory or feeling to mind.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "evoke memories of harvest season",
+      "evoke sympathy for a minor character"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-exacting",
+    "type": "vocabulary",
+    "word": "Exacting",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "कठोर माँग वाला",
+    "englishMeaning": "Requiring great care or effort.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an exacting set of standards",
+      "an exacting editor"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-exalt",
+    "type": "vocabulary",
+    "word": "Exalt",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "उच्च स्थान देना",
+    "englishMeaning": "Raise in rank or praise very highly.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "exalt a ruler as a hero",
+      "exalt diligence above brilliance"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-exasperate",
+    "type": "vocabulary",
+    "word": "Exasperate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बेहद चिढ़ाना",
+    "englishMeaning": "Irritate someone intensely.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "exasperate passengers with repeated delays",
+      "exasperate a colleague by missing deadlines"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-exculpate",
+    "type": "vocabulary",
+    "word": "Exculpate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "दोषमुक्त सिद्ध करना",
+    "englishMeaning": "Show that someone is free from blame.",
+    "synonyms": [
+      "exonerate",
+      "absolve"
+    ],
+    "antonyms": [
+      "implicate"
+    ],
+    "examples": [
+      "exculpate a suspect with video evidence",
+      "exculpate the clerk through an independent audit"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-execrate",
+    "type": "vocabulary",
+    "word": "Execrate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "घोर घृणा करना",
+    "englishMeaning": "Express intense hatred for someone or something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "execrate a tyrant's rule",
+      "execrate cruelty in public life"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-exemplary",
+    "type": "vocabulary",
+    "word": "Exemplary",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अनुकरणीय",
+    "englishMeaning": "Worthy of being followed as a model.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an exemplary record of service",
+      "display exemplary patience in a crisis"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-exhort",
+    "type": "vocabulary",
+    "word": "Exhort",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "पुरज़ोर आग्रह करना",
+    "englishMeaning": "Urge someone strongly to act.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "exhort residents to vote",
+      "exhort staff to report safety problems"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-exonerate",
+    "type": "vocabulary",
+    "word": "Exonerate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "दोषमुक्त करना",
+    "englishMeaning": "Officially clear someone of blame.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "exonerate a wrongly convicted person",
+      "exonerate the crew after an inquiry"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-exorbitant",
+    "type": "vocabulary",
+    "word": "Exorbitant",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "हद से ज़्यादा",
+    "englishMeaning": "Unreasonably high, especially in price.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an exorbitant rent",
+      "pay an exorbitant fee for repairs"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-expedient",
+    "type": "vocabulary",
+    "word": "Expedient",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "तात्कालिक लाभदायक",
+    "englishMeaning": "Convenient for a purpose, even at a cost to principle.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an expedient concession before an election",
+      "choose an expedient funding arrangement"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-expedite",
+    "type": "vocabulary",
+    "word": "Expedite",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "शीघ्र पूरा कराना",
+    "englishMeaning": "Make a process happen faster.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "expedite a passport renewal",
+      "expedite delivery of emergency supplies"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-explicit",
+    "type": "vocabulary",
+    "word": "Explicit",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सुस्पष्ट",
+    "englishMeaning": "Stated clearly and in detail.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "explicit instructions for filing",
+      "receive explicit consent before publishing"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-exposition",
+    "type": "vocabulary",
+    "word": "Exposition",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "विस्तृत व्याख्या",
+    "englishMeaning": "A systematic explanation of an idea or subject.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an exposition of a new theory",
+      "give a clear exposition of the evidence"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-expropriate",
+    "type": "vocabulary",
+    "word": "Expropriate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "संपत्ति अधिग्रहित करना",
+    "englishMeaning": "Take privately owned property by public authority.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "expropriate land for a railway",
+      "expropriate assets under emergency powers"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-expunge",
+    "type": "vocabulary",
+    "word": "Expunge",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "पूरी तरह मिटाना",
+    "englishMeaning": "Remove something completely from a record.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "expunge an inaccurate entry",
+      "expunge the conviction from the record"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-expurgate",
+    "type": "vocabulary",
+    "word": "Expurgate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "आपत्तिजनक अंश हटाना",
+    "englishMeaning": "Remove passages considered offensive from a text.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "expurgate a play for a school production",
+      "expurgate a passage before publication"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-extant",
+    "type": "vocabulary",
+    "word": "Extant",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अब भी विद्यमान",
+    "englishMeaning": "Still in existence.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "the oldest extant copy of the text",
+      "compare two extant manuscripts"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-extenuate",
+    "type": "vocabulary",
+    "word": "Extenuate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "गंभीरता कम करना",
+    "englishMeaning": "Make a fault seem less serious by citing circumstances.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "extenuate misconduct by explaining the pressure",
+      "fail to extenuate a deliberate offence"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-extol",
+    "type": "vocabulary",
+    "word": "Extol",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बहुत प्रशंसा करना",
+    "englishMeaning": "Praise enthusiastically.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "extol the virtues of patience",
+      "extol improvements in public transport"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-extort",
+    "type": "vocabulary",
+    "word": "Extort",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "जबरन वसूल करना",
+    "englishMeaning": "Obtain something by force or threat.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "extort money from a shopkeeper",
+      "extort a payment with threatening letters"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-extraneous",
+    "type": "vocabulary",
+    "word": "Extraneous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अप्रासंगिक",
+    "englishMeaning": "Unrelated to the matter under consideration.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "remove extraneous details",
+      "ignore extraneous noise in the recording"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-extrapolate",
+    "type": "vocabulary",
+    "word": "Extrapolate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "ज्ञात जानकारी से आगे अनुमान लगाना",
+    "englishMeaning": "Extend a known pattern to estimate unknown values.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "extrapolate future demand from sales data",
+      "extrapolate beyond the measured range"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-extricate",
+    "type": "vocabulary",
+    "word": "Extricate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "छुड़ाना",
+    "englishMeaning": "Free someone or something from difficulty or entanglement.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "extricate a cyclist from wreckage",
+      "extricate a firm from a bad contract"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-exult",
+    "type": "vocabulary",
+    "word": "Exult",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "आनंदित होना",
+    "englishMeaning": "Rejoice openly in a success.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "exult in an unexpected victory",
+      "exult at the court's decision"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  }
+]

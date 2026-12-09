@@ -1,0 +1,3783 @@
+[
+  {
+    "id": "vocab-0004",
+    "type": "vocabulary",
+    "word": "Decline",
+    "hindiMeaning": "गिरावट / अस्वीकार करना",
+    "partOfSpeech": "verb",
+    "pronunciation": "dih-KLYN",
+    "englishMeaning": "Become smaller, weaker, or less in amount.",
+    "synonyms": [
+      "decrease",
+      "diminish",
+      "wane"
+    ],
+    "antonyms": [
+      "increase",
+      "grow"
+    ],
+    "examples": [
+      "Demand may decline when prices rise.",
+      "Travel expenditure declined during the winter quarter."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "beginner",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "verb",
+      "beginner"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0013",
+    "type": "vocabulary",
+    "word": "Diligence",
+    "hindiMeaning": "परिश्रम / लगन",
+    "partOfSpeech": "noun",
+    "pronunciation": "DIL-ih-juhns",
+    "englishMeaning": "Careful and persistent work or effort.",
+    "synonyms": [
+      "perseverance",
+      "industriousness",
+      "assiduity"
+    ],
+    "antonyms": [
+      "sloth",
+      "negligence"
+    ],
+    "examples": [
+      "Success in competitive examinations demands persistent diligence.",
+      "Due diligence revealed hidden liabilities in the target company."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "beginner",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "noun",
+      "beginner"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0034",
+    "type": "vocabulary",
+    "word": "Disparate",
+    "hindiMeaning": "भिन्न / असमान / बेमेल",
+    "partOfSpeech": "adjective",
+    "pronunciation": "DIS-per-uht",
+    "englishMeaning": "Essentially different in kind; not comparable.",
+    "synonyms": [
+      "divergent",
+      "dissimilar",
+      "heterogeneous"
+    ],
+    "antonyms": [
+      "homogeneous",
+      "uniform"
+    ],
+    "examples": [
+      "The merger united disparate corporate cultures.",
+      "Researchers collected disparate data points."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0048",
+    "type": "vocabulary",
+    "word": "Diffident",
+    "hindiMeaning": "संकोची / आत्मसंदेही",
+    "partOfSpeech": "adjective",
+    "pronunciation": "DIF-ih-duhnt",
+    "englishMeaning": "Modest or shy because of a lack of self-confidence.",
+    "synonyms": [
+      "shy",
+      "bashful",
+      "hesitant"
+    ],
+    "antonyms": [
+      "confident",
+      "assertive"
+    ],
+    "examples": [
+      "The intern was diffident when presenting before the board.",
+      "Under patient mentorship, the diffident recruit flourished."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0077",
+    "type": "vocabulary",
+    "word": "Deleterious",
+    "hindiMeaning": "हानिकर / अहितकर",
+    "partOfSpeech": "adjective",
+    "pronunciation": "del-ih-TEER-ee-uhs",
+    "englishMeaning": "Causing harm or damage.",
+    "synonyms": [
+      "detrimental",
+      "injurious",
+      "damaging"
+    ],
+    "antonyms": [
+      "beneficial",
+      "advantageous"
+    ],
+    "examples": [
+      "Chronic stress has a deleterious effect on cognition.",
+      "Monopolies can have deleterious impacts on pricing."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0101",
+    "type": "vocabulary",
+    "word": "Duplicity",
+    "hindiMeaning": "धोखेबाजी / कपट",
+    "partOfSpeech": "noun",
+    "pronunciation": "doo-PLIS-ih-tee",
+    "englishMeaning": "Deceitfulness; double-dealing.",
+    "synonyms": [
+      "deceit",
+      "treachery",
+      "fraud"
+    ],
+    "antonyms": [
+      "candor",
+      "honesty"
+    ],
+    "examples": [
+      "The CFO was dismissed after independent forensics revealed financial duplicity.",
+      "Her political career collapsed under mounting evidence of duplicity."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "noun",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-007",
+    "type": "vocabulary",
+    "word": "Debunk",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "भ्रम दूर करना",
+    "englishMeaning": "Show that a widely believed claim is false.",
+    "synonyms": [
+      "discredit"
+    ],
+    "antonyms": [
+      "substantiate"
+    ],
+    "examples": [
+      "The analyst debunked the claim that rents had doubled.",
+      "The experiment debunked the explanation proposed in the manual."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-008",
+    "type": "vocabulary",
+    "word": "Defer",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "स्थगित करना",
+    "englishMeaning": "Put an action off until later.",
+    "synonyms": [
+      "postpone"
+    ],
+    "antonyms": [
+      "expedite"
+    ],
+    "examples": [
+      "The trustees chose to defer the vote until the audit arrived.",
+      "The mill deferred maintenance until the seasonal shutdown."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-009",
+    "type": "vocabulary",
+    "word": "Delineate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "रेखांकित करना",
+    "englishMeaning": "Describe the boundaries or details of something precisely.",
+    "synonyms": [
+      "outline"
+    ],
+    "antonyms": [
+      "blur"
+    ],
+    "examples": [
+      "The contract delineates the obligations of each partner.",
+      "The map delineates the area supplied by the reservoir."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-010",
+    "type": "vocabulary",
+    "word": "Dispel",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "दूर करना",
+    "englishMeaning": "Make a doubt or belief disappear.",
+    "synonyms": [
+      "dissipate"
+    ],
+    "antonyms": [
+      "reinforce"
+    ],
+    "examples": [
+      "Publishing the accounts dispelled rumours about the fund.",
+      "The rehearsal dispelled her fear of speaking to the panel."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-011",
+    "type": "vocabulary",
+    "word": "Divulge",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "प्रकट करना",
+    "englishMeaning": "Make private information known.",
+    "synonyms": [
+      "disclose"
+    ],
+    "antonyms": [
+      "conceal"
+    ],
+    "examples": [
+      "The negotiators refused to divulge the proposed price.",
+      "The agency cannot divulge the names of respondents."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-036",
+    "type": "vocabulary",
+    "word": "Dearth",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "अभाव",
+    "englishMeaning": "A lack of something needed or wanted.",
+    "synonyms": [
+      "scarcity"
+    ],
+    "antonyms": [
+      "plenty"
+    ],
+    "examples": [
+      "There was a dearth of reliable estimates for smaller towns.",
+      "The hiring team faced a dearth of qualified applicants."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-037",
+    "type": "vocabulary",
+    "word": "Deference",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "आदर",
+    "englishMeaning": "Respectful yielding to another person’s judgment.",
+    "synonyms": [
+      "regard"
+    ],
+    "antonyms": [
+      "defiance"
+    ],
+    "examples": [
+      "In deference to local residents, the organisers moved the event indoors.",
+      "The junior officer showed deference to the panel without concealing her concerns."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-038",
+    "type": "vocabulary",
+    "word": "Dichotomy",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "द्विभाजन",
+    "englishMeaning": "A division into two contrasting groups or ideas.",
+    "synonyms": [
+      "split"
+    ],
+    "antonyms": [
+      "continuum"
+    ],
+    "examples": [
+      "The article questions the dichotomy between public and private benefit, arguing that the two can overlap.",
+      "The survey imposed a dichotomy where responses ranged gradually."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-039",
+    "type": "vocabulary",
+    "word": "Discrepancy",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "विसंगति",
+    "englishMeaning": "A difference between things expected to agree.",
+    "synonyms": [
+      "mismatch"
+    ],
+    "antonyms": [
+      "agreement"
+    ],
+    "examples": [
+      "The report explains the discrepancy between the two invoices.",
+      "A second count revealed a discrepancy of ten ballots."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-057",
+    "type": "vocabulary",
+    "word": "Discursive",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "विषयांतर करने वाला",
+    "englishMeaning": "Moving loosely from one subject to another.",
+    "synonyms": [
+      "digressive"
+    ],
+    "antonyms": [
+      "focused"
+    ],
+    "examples": [
+      "Her discursive introduction ranged from railway maps to census design.",
+      "The notes were too discursive for a five-minute briefing."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dabble",
+    "type": "vocabulary",
+    "word": "Dabble",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "ऊपरी तौर पर करना",
+    "englishMeaning": "Take a casual interest in an activity.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "dabble in pottery",
+      "dabble in local politics"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dainty",
+    "type": "vocabulary",
+    "word": "Dainty",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "नाज़ुक",
+    "englishMeaning": "Delicately small and pretty.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a dainty porcelain cup",
+      "a dainty embroidered collar"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dally",
+    "type": "vocabulary",
+    "word": "Dally",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "समय गँवाना",
+    "englishMeaning": "Waste time by delaying.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "dally over a minor detail",
+      "dally at the station"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dank",
+    "type": "vocabulary",
+    "word": "Dank",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "नम और सीलनभरा",
+    "englishMeaning": "Unpleasantly damp and cold.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a dank cellar",
+      "dank air in a tunnel"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dastardly",
+    "type": "vocabulary",
+    "word": "Dastardly",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "नीच और कायरतापूर्ण",
+    "englishMeaning": "Wicked and cowardly.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a dastardly act of betrayal",
+      "a dastardly attack on a defenceless person"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-daunt",
+    "type": "vocabulary",
+    "word": "Daunt",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "हतोत्साहित करना",
+    "englishMeaning": "Make someone lose courage.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "daunt even experienced climbers",
+      "do not let the complexity daunt you"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dawdle",
+    "type": "vocabulary",
+    "word": "Dawdle",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "सुस्ती में समय गँवाना",
+    "englishMeaning": "Move or act more slowly than necessary.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "dawdle on the way to school",
+      "dawdle over breakfast"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-debacle",
+    "type": "vocabulary",
+    "word": "Debacle",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "पूर्ण विफलता",
+    "englishMeaning": "A humiliating or disastrous failure.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a costly transport debacle",
+      "learn from the election debacle"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-debase",
+    "type": "vocabulary",
+    "word": "Debase",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "गुणवत्ता गिराना",
+    "englishMeaning": "Lower the value or dignity of something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "debase public debate with insults",
+      "debase a currency through reckless issuance"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-debauchery",
+    "type": "vocabulary",
+    "word": "Debauchery",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "भोग-विलास",
+    "englishMeaning": "Excessive indulgence in sensual pleasures.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a night of debauchery",
+      "condemn the court's debauchery"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-debilitate",
+    "type": "vocabulary",
+    "word": "Debilitate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "कमज़ोर करना",
+    "englishMeaning": "Make someone or something severely weak.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "debilitate a patient through exhaustion",
+      "debilitate the economy with prolonged disruption"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-decadent",
+    "type": "vocabulary",
+    "word": "Decadent",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "विलास में पतित",
+    "englishMeaning": "Marked by excessive luxury or self-indulgence.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a decadent court",
+      "a decadent lifestyle amid shortages"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-decant",
+    "type": "vocabulary",
+    "word": "Decant",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "उँडेलना",
+    "englishMeaning": "Pour liquid off sediment into another vessel.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "decant wine before dinner",
+      "decant the clear solution"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-decimate",
+    "type": "vocabulary",
+    "word": "Decimate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बड़े पैमाने पर नष्ट करना",
+    "englishMeaning": "Kill or destroy a large proportion.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "decimate a pest population",
+      "decimate the crop during a drought"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-decipher",
+    "type": "vocabulary",
+    "word": "Decipher",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "कूट का अर्थ निकालना",
+    "englishMeaning": "Make sense of difficult writing or a code.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "decipher faded handwriting",
+      "decipher a coded message"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-decorum",
+    "type": "vocabulary",
+    "word": "Decorum",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "शिष्टाचार",
+    "englishMeaning": "Behaviour appropriate to a formal occasion.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "maintain decorum in court",
+      "a breach of parliamentary decorum"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-decrepit",
+    "type": "vocabulary",
+    "word": "Decrepit",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "जर्जर",
+    "englishMeaning": "Worn out or feeble through age.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a decrepit bus",
+      "a decrepit warehouse awaiting repair"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-decry",
+    "type": "vocabulary",
+    "word": "Decry",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "कड़ी निंदा करना",
+    "englishMeaning": "Publicly condemn something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "decry cuts to public transport",
+      "decry corruption in hiring"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deduce",
+    "type": "vocabulary",
+    "word": "Deduce",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "तर्क से निष्कर्ष निकालना",
+    "englishMeaning": "Reach a conclusion from available facts.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deduce the route from tyre marks",
+      "deduce a rule from several examples"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deface",
+    "type": "vocabulary",
+    "word": "Deface",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "रूप बिगाड़ना",
+    "englishMeaning": "Damage the surface or appearance of something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deface a monument with graffiti",
+      "deface a library book"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-defame",
+    "type": "vocabulary",
+    "word": "Defame",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बदनाम करना",
+    "englishMeaning": "Harm someone's reputation with false statements.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "defame a rival in print",
+      "use a rumour to defame an official"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-default",
+    "type": "vocabulary",
+    "word": "Default",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "भुगतान में चूक करना",
+    "englishMeaning": "Fail to meet a financial obligation.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "default on a mortgage",
+      "default on scheduled payments"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-defiance",
+    "type": "vocabulary",
+    "word": "Defiance",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "अवज्ञा",
+    "englishMeaning": "Open resistance to authority.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an act of defiance against censorship",
+      "continue trading in defiance of an order"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deficit",
+    "type": "vocabulary",
+    "word": "Deficit",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "घाटा",
+    "englishMeaning": "An amount by which a total falls short.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "run a budget deficit",
+      "reduce the trade deficit"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-defile",
+    "type": "vocabulary",
+    "word": "Defile",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अपवित्र करना",
+    "englishMeaning": "Violate the purity of something held sacred.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "defile a shrine",
+      "defile a burial site by vandalism"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deflect",
+    "type": "vocabulary",
+    "word": "Deflect",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "दिशा मोड़ना",
+    "englishMeaning": "Cause something to turn aside.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deflect the shot with a shield",
+      "deflect an awkward question"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deft",
+    "type": "vocabulary",
+    "word": "Deft",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "निपुण",
+    "englishMeaning": "Neatly skilful and quick.",
+    "synonyms": [
+      "adroit",
+      "skilful"
+    ],
+    "antonyms": [
+      "clumsy"
+    ],
+    "examples": [
+      "a deft movement of the hand",
+      "a deft piece of diplomacy"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-defunct",
+    "type": "vocabulary",
+    "word": "Defunct",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "बंद पड़ा",
+    "englishMeaning": "No longer operating or existing.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a defunct news agency",
+      "search the archives of a defunct company"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deign",
+    "type": "vocabulary",
+    "word": "Deign",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अनुग्रह करके करना",
+    "englishMeaning": "Do something one regards as beneath one's dignity.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deign to answer a letter",
+      "deign to speak to the attendants"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-delegate",
+    "type": "vocabulary",
+    "word": "Delegate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अधिकार सौंपना",
+    "englishMeaning": "Assign a responsibility to someone else.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "delegate scheduling to an assistant",
+      "delegate authority to regional offices"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-delimit",
+    "type": "vocabulary",
+    "word": "Delimit",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "सीमा तय करना",
+    "englishMeaning": "Fix the limits of an area or activity.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "delimit a study area",
+      "delimit the committee's responsibilities"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-delude",
+    "type": "vocabulary",
+    "word": "Delude",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "भ्रम में रखना",
+    "englishMeaning": "Make someone believe something false.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "delude investors with false projections",
+      "delude oneself about the odds"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deluge",
+    "type": "vocabulary",
+    "word": "Deluge",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "जलप्रलय",
+    "englishMeaning": "A great flood or overwhelming quantity.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a deluge after the dam failed",
+      "receive a deluge of applications"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-demean",
+    "type": "vocabulary",
+    "word": "Demean",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अपमानित करना",
+    "englishMeaning": "Diminish the dignity of someone.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "demean staff with public insults",
+      "demean a colleague's role"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-demeanour",
+    "type": "vocabulary",
+    "word": "Demeanour",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "हावभाव",
+    "englishMeaning": "Outward manner or bearing.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a calm demeanour under questioning",
+      "a friendly demeanour at reception"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-demise",
+    "type": "vocabulary",
+    "word": "Demise",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "अंत",
+    "englishMeaning": "The end or downfall of something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "the demise of a weekly newspaper",
+      "trace the demise of the industry"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-demur",
+    "type": "vocabulary",
+    "word": "Demur",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "आपत्ति करना",
+    "englishMeaning": "Raise doubts or objections.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "demur at the proposed fee",
+      "demur when asked to sign"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-demure",
+    "type": "vocabulary",
+    "word": "Demure",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "संकोची",
+    "englishMeaning": "Quiet and reserved in manner or appearance.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a demure smile",
+      "a demure manner at the reception"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-denigrate",
+    "type": "vocabulary",
+    "word": "Denigrate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "बदनाम करना",
+    "englishMeaning": "Criticise unfairly or belittle.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "denigrate a rival's work",
+      "denigrate people for their background"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-denizen",
+    "type": "vocabulary",
+    "word": "Denizen",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "निवासी",
+    "englishMeaning": "A habitual inhabitant of a place.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a denizen of the deep sea",
+      "a long-time denizen of the district"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-denounce",
+    "type": "vocabulary",
+    "word": "Denounce",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "सार्वजनिक निंदा करना",
+    "englishMeaning": "Condemn openly and forcefully.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "denounce the use of torture",
+      "denounce a fraudulent deal"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deplete",
+    "type": "vocabulary",
+    "word": "Deplete",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "घटा देना",
+    "englishMeaning": "Use up a substantial part of a supply.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deplete groundwater reserves",
+      "deplete the emergency fund"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deplore",
+    "type": "vocabulary",
+    "word": "Deplore",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "गहरा खेद जताना",
+    "englishMeaning": "Express strong disapproval or regret.",
+    "synonyms": [
+      "condemn",
+      "lament"
+    ],
+    "antonyms": [
+      "applaud"
+    ],
+    "examples": [
+      "deplore the loss of wetlands",
+      "deplore violence against civilians"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deploy",
+    "type": "vocabulary",
+    "word": "Deploy",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "तैनात करना",
+    "englishMeaning": "Position people or resources for effective use.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deploy crews across the district",
+      "deploy a backup server"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-depose",
+    "type": "vocabulary",
+    "word": "Depose",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "पदच्युत करना",
+    "englishMeaning": "Remove a leader from office by force or authority.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "depose the monarch",
+      "depose a president in a coup"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-depravity",
+    "type": "vocabulary",
+    "word": "Depravity",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "नैतिक पतन",
+    "englishMeaning": "Extreme moral corruption.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an act of shocking depravity",
+      "expose the regime's depravity"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deprecate",
+    "type": "vocabulary",
+    "word": "Deprecate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "नापसंदगी जताना",
+    "englishMeaning": "Express disapproval of something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deprecate personal attacks",
+      "deprecate the proposal as wasteful"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-derange",
+    "type": "vocabulary",
+    "word": "Derange",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अव्यवस्थित करना",
+    "englishMeaning": "Throw an arrangement or function out of order.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "derange the factory's schedule",
+      "derange the gears by forcing the lever"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-derelict",
+    "type": "vocabulary",
+    "word": "Derelict",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "परित्यक्त और जर्जर",
+    "englishMeaning": "Abandoned and in poor condition.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a derelict factory",
+      "restore a derelict railway station"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deride",
+    "type": "vocabulary",
+    "word": "Deride",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "उपहास करना",
+    "englishMeaning": "Laugh at someone or something contemptuously.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deride an opponent's accent",
+      "deride the plan as unrealistic"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-derivative",
+    "type": "vocabulary",
+    "word": "Derivative",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अनुकरणात्मक",
+    "englishMeaning": "Largely taken from an existing work or idea.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a derivative film",
+      "criticise a design as derivative"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-derogate",
+    "type": "vocabulary",
+    "word": "Derogate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "महत्त्व घटाना",
+    "englishMeaning": "Detract from the force or standing of something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "derogate from a legal obligation",
+      "derogate from a constitutionally protected right"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-descry",
+    "type": "vocabulary",
+    "word": "Descry",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "दूर से देख पाना",
+    "englishMeaning": "Catch sight of something difficult to see.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "descry a ship on the horizon",
+      "descry a path through the mist"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-desecrate",
+    "type": "vocabulary",
+    "word": "Desecrate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अपवित्र करना",
+    "englishMeaning": "Treat a sacred place or object with violent disrespect.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "desecrate a memorial",
+      "desecrate a place of worship"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-desiccate",
+    "type": "vocabulary",
+    "word": "Desiccate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "पूरी तरह सुखाना",
+    "englishMeaning": "Remove moisture thoroughly.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "desiccate herbs for storage",
+      "desiccate a sample before weighing it"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-desolate",
+    "type": "vocabulary",
+    "word": "Desolate",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "उजाड़",
+    "englishMeaning": "Empty and bleak.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a desolate stretch of highway",
+      "a desolate village after evacuation"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-despondent",
+    "type": "vocabulary",
+    "word": "Despondent",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "निराश",
+    "englishMeaning": "Deeply discouraged and low in spirits.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "feel despondent after several rejections",
+      "grow despondent about the negotiations"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-despot",
+    "type": "vocabulary",
+    "word": "Despot",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "निरंकुश शासक",
+    "englishMeaning": "A ruler with absolute power, especially a tyrannical one.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "overthrow a despot",
+      "flee the rule of a despot"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-destitute",
+    "type": "vocabulary",
+    "word": "Destitute",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "निर्धन",
+    "englishMeaning": "Lacking the basic necessities of life.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a destitute family",
+      "leave workers destitute after closure"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-desultory",
+    "type": "vocabulary",
+    "word": "Desultory",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "बेतरतीब",
+    "englishMeaning": "Lacking a steady plan or purpose.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a desultory search",
+      "a desultory conversation about work"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-detente",
+    "type": "vocabulary",
+    "word": "Detente",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "तनाव में कमी",
+    "englishMeaning": "A relaxation of strained relations.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "seek detente between rival countries",
+      "a brief period of detente"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-deter",
+    "type": "vocabulary",
+    "word": "Deter",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "रोकना",
+    "englishMeaning": "Discourage an action through fear or difficulty.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "deter fraud through audits",
+      "deter theft with better lighting"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-detract",
+    "type": "vocabulary",
+    "word": "Detract",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "महत्त्व घटाना",
+    "englishMeaning": "Take away from the value or quality of something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "detract from the merits of the play",
+      "let poor formatting detract from the report"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-devolve",
+    "type": "vocabulary",
+    "word": "Devolve",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अधिकार हस्तांतरित करना",
+    "englishMeaning": "Transfer power from a central body to a lower level.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "devolve planning to local councils",
+      "devolve authority to regional managers"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dexterous",
+    "type": "vocabulary",
+    "word": "Dexterous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "हाथों से कुशल",
+    "englishMeaning": "Skilful and precise with the hands.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a dexterous repair of a watch",
+      "dexterous fingers for weaving"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-diabolical",
+    "type": "vocabulary",
+    "word": "Diabolical",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "पैशाचिक",
+    "englishMeaning": "Extremely cruel or wicked.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a diabolical scheme to punish rivals",
+      "denounce a diabolical act of cruelty"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-diaphanous",
+    "type": "vocabulary",
+    "word": "Diaphanous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "झीना",
+    "englishMeaning": "Light and almost transparent.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a diaphanous curtain",
+      "diaphanous fabric layered over silk"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-diatribe",
+    "type": "vocabulary",
+    "word": "Diatribe",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "कटु भाषण",
+    "englishMeaning": "A forceful and bitter verbal attack.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "launch into a diatribe against the council",
+      "publish a diatribe about the new rules"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-diction",
+    "type": "vocabulary",
+    "word": "Diction",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "शब्द-चयन",
+    "englishMeaning": "Choice and use of words.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "formal diction in legal documents",
+      "compare the diction of two poets"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-didactic",
+    "type": "vocabulary",
+    "word": "Didactic",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "उपदेशात्मक",
+    "englishMeaning": "Intended to teach, sometimes too explicitly.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a didactic fable",
+      "a didactic tone in the closing scene"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-diffuse",
+    "type": "vocabulary",
+    "word": "Diffuse",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "फैलाना",
+    "englishMeaning": "Spread something over a wide area.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "diffuse light through frosted glass",
+      "diffuse heat evenly"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dilapidated",
+    "type": "vocabulary",
+    "word": "Dilapidated",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "जीर्ण-शीर्ण",
+    "englishMeaning": "In disrepair through age or neglect.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a dilapidated farmhouse",
+      "repair dilapidated school buildings"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dilatory",
+    "type": "vocabulary",
+    "word": "Dilatory",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "टालमटोल करने वाला",
+    "englishMeaning": "Tending to cause delay.",
+    "synonyms": [
+      "slow",
+      "procrastinating"
+    ],
+    "antonyms": [
+      "prompt"
+    ],
+    "examples": [
+      "dilatory tactics in court",
+      "a dilatory response to the complaint"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dilemma",
+    "type": "vocabulary",
+    "word": "Dilemma",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "दुविधा",
+    "englishMeaning": "A difficult choice between alternatives.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "face an ethical dilemma",
+      "resolve a dilemma over scarce funds"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-diminutive",
+    "type": "vocabulary",
+    "word": "Diminutive",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अति छोटा",
+    "englishMeaning": "Unusually small in size.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a diminutive model of a train",
+      "a diminutive bird with a loud call"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dire",
+    "type": "vocabulary",
+    "word": "Dire",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अत्यंत गंभीर",
+    "englishMeaning": "Extremely serious or urgent.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a dire shortage of doctors",
+      "issue a dire warning about supplies"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disabuse",
+    "type": "vocabulary",
+    "word": "Disabuse",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "भ्रम दूर करना",
+    "englishMeaning": "Free someone from a mistaken belief.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "disabuse customers of the idea that delivery is free",
+      "disabuse a student of a common misconception"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disaffected",
+    "type": "vocabulary",
+    "word": "Disaffected",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "असंतुष्ट",
+    "englishMeaning": "No longer loyal because of dissatisfaction.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "win back disaffected voters",
+      "a group of disaffected staff"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disavow",
+    "type": "vocabulary",
+    "word": "Disavow",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "संबंध से इनकार करना",
+    "englishMeaning": "Deny responsibility for or support of something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "disavow a former ally",
+      "disavow the remarks publicly"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disband",
+    "type": "vocabulary",
+    "word": "Disband",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "भंग करना",
+    "englishMeaning": "Break up an organised group.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "disband an obsolete committee",
+      "disband after the campaign ends"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disburse",
+    "type": "vocabulary",
+    "word": "Disburse",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "भुगतान करना",
+    "englishMeaning": "Pay out money from a fund.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "disburse scholarships to students",
+      "disburse the grant in stages"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-discern",
+    "type": "vocabulary",
+    "word": "Discern",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "पहचान पाना",
+    "englishMeaning": "Recognise or distinguish something difficult to see or understand.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "discern a pattern in the data",
+      "discern genuine concern in her voice"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disclaim",
+    "type": "vocabulary",
+    "word": "Disclaim",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "दावा छोड़ना",
+    "englishMeaning": "Deny responsibility for or interest in something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "disclaim liability for lost items",
+      "disclaim any right to the estate"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-discomfit",
+    "type": "vocabulary",
+    "word": "Discomfit",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "असहज करना",
+    "englishMeaning": "Make someone uneasy or embarrassed.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "discomfit a speaker with direct questions",
+      "discomfit officials with an unexpected audit"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disconcert",
+    "type": "vocabulary",
+    "word": "Disconcert",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "विचलित करना",
+    "englishMeaning": "Upset someone's composure or confidence.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "disconcert the driver with a sudden noise",
+      "disconcert a witness with new evidence"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-discordant",
+    "type": "vocabulary",
+    "word": "Discordant",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "बेमेल",
+    "englishMeaning": "Clashing or lacking harmony.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "discordant notes on a piano",
+      "discordant accounts of the same event"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-discredit",
+    "type": "vocabulary",
+    "word": "Discredit",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "विश्वसनीयता गिराना",
+    "englishMeaning": "Cause people to doubt a claim or person.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "discredit a theory with new findings",
+      "discredit a witness through cross-examination"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-discreet",
+    "type": "vocabulary",
+    "word": "Discreet",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "विवेकपूर्ण और गोपनीय",
+    "englishMeaning": "Careful to avoid attracting attention or causing embarrassment.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "make a discreet inquiry",
+      "a discreet reminder about the bill"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-discrete",
+    "type": "vocabulary",
+    "word": "Discrete",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अलग-अलग",
+    "englishMeaning": "Separate and individually distinct.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "divide the work into discrete tasks",
+      "identify discrete stages in the process"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disdain",
+    "type": "vocabulary",
+    "word": "Disdain",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "तिरस्कार",
+    "englishMeaning": "The feeling that something is unworthy of respect.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "look at the bribe with disdain",
+      "express disdain for empty slogans"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disentangle",
+    "type": "vocabulary",
+    "word": "Disentangle",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "सुलझाना",
+    "englishMeaning": "Free something from a tangle or confusion.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "disentangle cords behind a desk",
+      "disentangle two overlapping claims"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disgruntled",
+    "type": "vocabulary",
+    "word": "Disgruntled",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "असंतुष्ट",
+    "englishMeaning": "Annoyed or dissatisfied.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a disgruntled customer",
+      "hear grievances from disgruntled staff"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dishevelled",
+    "type": "vocabulary",
+    "word": "Dishevelled",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "बिखरा हुआ",
+    "englishMeaning": "Untidy in hair or dress.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "arrive dishevelled after a long journey",
+      "a dishevelled appearance"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disingenuous",
+    "type": "vocabulary",
+    "word": "Disingenuous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "कपटपूर्ण",
+    "englishMeaning": "Misleading by pretending to be frank or innocent.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a disingenuous denial",
+      "make a disingenuous appeal to fairness"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disinterested",
+    "type": "vocabulary",
+    "word": "Disinterested",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "निष्पक्ष",
+    "englishMeaning": "Free from personal stake or bias.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a disinterested observer",
+      "seek a disinterested opinion on the dispute"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disjointed",
+    "type": "vocabulary",
+    "word": "Disjointed",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "असंबद्ध",
+    "englishMeaning": "Lacking logical connection between parts.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a disjointed speech",
+      "a disjointed narrative with abrupt shifts"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dismantle",
+    "type": "vocabulary",
+    "word": "Dismantle",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "खोलकर अलग करना",
+    "englishMeaning": "Take a structure or system apart.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "dismantle a temporary stage",
+      "dismantle an outdated distribution network"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dismay",
+    "type": "vocabulary",
+    "word": "Dismay",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "हतोत्साह",
+    "englishMeaning": "Distress caused by an unwelcome surprise.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "watch in dismay as the bridge cracks",
+      "express dismay at the revised figures"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disparage",
+    "type": "vocabulary",
+    "word": "Disparage",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "नीचा दिखाना",
+    "englishMeaning": "Speak of someone or something dismissively.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "disparage an apprentice's work",
+      "disparage a novel without reading it"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dispassionate",
+    "type": "vocabulary",
+    "word": "Dispassionate",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "भावनारहित और निष्पक्ष",
+    "englishMeaning": "Judging calmly without emotional involvement.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a dispassionate assessment",
+      "remain dispassionate in a heated hearing"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dispense",
+    "type": "vocabulary",
+    "word": "Dispense",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "वितरित करना",
+    "englishMeaning": "Give out supplies or services.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "dispense medicine at a clinic",
+      "dispense tickets from a machine"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disperse",
+    "type": "vocabulary",
+    "word": "Disperse",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "तितर-बितर होना",
+    "englishMeaning": "Scatter in different directions.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "disperse after the rally",
+      "watch birds disperse at dusk"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disposition",
+    "type": "vocabulary",
+    "word": "Disposition",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "स्वभाव",
+    "englishMeaning": "A person's usual temperament.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a cheerful disposition",
+      "have a disposition inclined to caution"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disquiet",
+    "type": "vocabulary",
+    "word": "Disquiet",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "बेचैनी",
+    "englishMeaning": "A feeling of unease.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "growing disquiet about debt",
+      "cause disquiet among residents"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dissemble",
+    "type": "vocabulary",
+    "word": "Dissemble",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "असली भावना छिपाना",
+    "englishMeaning": "Hide one's true motives or feelings.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "dissemble about her intentions",
+      "learn to dissemble in public"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-disseminate",
+    "type": "vocabulary",
+    "word": "Disseminate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "व्यापक रूप से फैलाना",
+    "englishMeaning": "Spread information widely.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "disseminate the findings online",
+      "disseminate public health advice"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dissent",
+    "type": "vocabulary",
+    "word": "Dissent",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "असहमति",
+    "englishMeaning": "Public disagreement with an opinion or decision.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "allow peaceful dissent",
+      "record the reasons for dissent"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dissident",
+    "type": "vocabulary",
+    "word": "Dissident",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "असंतुष्ट विरोधी",
+    "englishMeaning": "A person who openly challenges an established authority.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "detain a political dissident",
+      "interview a dissident in exile"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dissipate",
+    "type": "vocabulary",
+    "word": "Dissipate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "धीरे-धीरे दूर होना",
+    "englishMeaning": "Disperse until no longer noticeable.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "wait for the mist to dissipate",
+      "allow tension to dissipate after the meeting"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dissolute",
+    "type": "vocabulary",
+    "word": "Dissolute",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "दुराचारी",
+    "englishMeaning": "Living in a way marked by excess and little restraint.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a dissolute heir",
+      "abandon a dissolute way of life"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dissuade",
+    "type": "vocabulary",
+    "word": "Dissuade",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "इरादा बदलने को मनाना",
+    "englishMeaning": "Persuade someone against an action.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "dissuade tourists from walking alone",
+      "dissuade a friend from resigning impulsively"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-distend",
+    "type": "vocabulary",
+    "word": "Distend",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "फुलाना",
+    "englishMeaning": "Expand something by pressure from within.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "distend the balloon with air",
+      "fluid that can distend the abdomen"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-distraught",
+    "type": "vocabulary",
+    "word": "Distraught",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "बहुत व्याकुल",
+    "englishMeaning": "Extremely upset and unable to think calmly.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a distraught parent",
+      "become distraught on hearing the news"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-diverge",
+    "type": "vocabulary",
+    "word": "Diverge",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अलग दिशा में जाना",
+    "englishMeaning": "Move or develop in different directions.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "trails that diverge after the bridge",
+      "opinions that diverge on taxes"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-divest",
+    "type": "vocabulary",
+    "word": "Divest",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "विनिवेश करना",
+    "englishMeaning": "Sell or dispose of an asset or ownership interest.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "divest shares in a subsidiary",
+      "divest from an unprofitable division"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-docile",
+    "type": "vocabulary",
+    "word": "Docile",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "आज्ञाकारी",
+    "englishMeaning": "Quiet and easy to control or teach.",
+    "synonyms": [
+      "tractable",
+      "pliant"
+    ],
+    "antonyms": [
+      "recalcitrant"
+    ],
+    "examples": [
+      "a docile pony",
+      "assume the class will remain docile"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-doctrinaire",
+    "type": "vocabulary",
+    "word": "Doctrinaire",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सिद्धांतों में अड़ियल",
+    "englishMeaning": "Rigidly applying theory without regard to circumstances.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a doctrinaire approach to reform",
+      "remain doctrinaire despite contrary results"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dormant",
+    "type": "vocabulary",
+    "word": "Dormant",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सुप्त",
+    "englishMeaning": "Inactive now but capable of becoming active.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a dormant volcano",
+      "reactivate a dormant account"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dour",
+    "type": "vocabulary",
+    "word": "Dour",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "कठोर और उदास",
+    "englishMeaning": "Stern, gloomy, and unsmiling.",
+    "synonyms": [
+      "stern",
+      "gloomy"
+    ],
+    "antonyms": [
+      "cheerful"
+    ],
+    "examples": [
+      "a dour caretaker",
+      "a dour expression throughout the ceremony"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dowdy",
+    "type": "vocabulary",
+    "word": "Dowdy",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "बदरंग और पुराना",
+    "englishMeaning": "Unfashionable or drab in appearance.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a dowdy old coat",
+      "make a dowdy lobby brighter"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-draconian",
+    "type": "vocabulary",
+    "word": "Draconian",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अत्यधिक कठोर",
+    "englishMeaning": "Unusually severe, especially of rules or penalties.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "draconian prison sentences",
+      "resist draconian restrictions on assembly"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-droll",
+    "type": "vocabulary",
+    "word": "Droll",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "विचित्र ढंग से मज़ेदार",
+    "englishMeaning": "Amusing in an oddly understated way.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a droll account of the mishap",
+      "make a droll observation"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-duress",
+    "type": "vocabulary",
+    "word": "Duress",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "दबाव",
+    "englishMeaning": "Compulsion by threats or force.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "sign a confession under duress",
+      "prove that the contract was signed under duress"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-dwindle",
+    "type": "vocabulary",
+    "word": "Dwindle",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "धीरे-धीरे घटना",
+    "englishMeaning": "Decrease steadily in size or quantity.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "let supplies dwindle",
+      "watch the queue dwindle"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  }
+]

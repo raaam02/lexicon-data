@@ -1,0 +1,686 @@
+[
+  {
+    "id": "vocab-0037",
+    "type": "vocabulary",
+    "word": "Scrutinize",
+    "hindiMeaning": "बारीकी से जांचना",
+    "partOfSpeech": "verb",
+    "pronunciation": "SKROO-tih-nyz",
+    "englishMeaning": "Examine or inspect closely and thoroughly.",
+    "synonyms": [
+      "inspect",
+      "audit",
+      "dissect"
+    ],
+    "antonyms": [
+      "ignore",
+      "overlook"
+    ],
+    "examples": [
+      "Auditors scrutinize transactions over fifty lakhs.",
+      "Scholars scrutinize primary historical documents."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "verb",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0039",
+    "type": "vocabulary",
+    "word": "Superfluous",
+    "hindiMeaning": "अनावश्यक / अतिरिक्त",
+    "partOfSpeech": "adjective",
+    "pronunciation": "soo-PER-floo-uhs",
+    "englishMeaning": "Unnecessary, especially being more than enough.",
+    "synonyms": [
+      "redundant",
+      "excessive",
+      "gratuitous"
+    ],
+    "antonyms": [
+      "essential",
+      "vital"
+    ],
+    "examples": [
+      "The revised manual excised superfluous procedures.",
+      "Clean writing avoids superfluous adjectives."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0067",
+    "type": "vocabulary",
+    "word": "Spurious",
+    "hindiMeaning": "नकली / जाली",
+    "partOfSpeech": "adjective",
+    "pronunciation": "SPYOOR-ee-uhs",
+    "englishMeaning": "Not being what it purports to be; false or fake.",
+    "synonyms": [
+      "fake",
+      "bogus",
+      "counterfeit"
+    ],
+    "antonyms": [
+      "genuine",
+      "authentic"
+    ],
+    "examples": [
+      "Algorithms help financial auditors detect spurious invoice claims.",
+      "The opposition criticized the government's spurious economic statistics."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0085",
+    "type": "vocabulary",
+    "word": "Sycophant",
+    "hindiMeaning": "चापलूस / खुशामदी",
+    "partOfSpeech": "noun",
+    "pronunciation": "SIK-uh-fuhnt",
+    "englishMeaning": "A person who acts obsequiously toward someone to gain advantage.",
+    "synonyms": [
+      "flatterer",
+      "toady",
+      "lackey"
+    ],
+    "antonyms": [
+      "critic",
+      "detractor"
+    ],
+    "examples": [
+      "Surrounded by sycophants, the leader heard no critique.",
+      "He refused to act like a sycophant to win promotion."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "noun",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0091",
+    "type": "vocabulary",
+    "word": "Sagacious",
+    "hindiMeaning": "बुद्धिमान / चतुर",
+    "partOfSpeech": "adjective",
+    "pronunciation": "suh-GAY-shuhs",
+    "englishMeaning": "Having or showing keen mental discernment and good judgment.",
+    "synonyms": [
+      "wise",
+      "shrewd",
+      "astute"
+    ],
+    "antonyms": [
+      "foolish",
+      "naive"
+    ],
+    "examples": [
+      "The firm flourished under her sagacious leadership.",
+      "Sagacious investors preserve cash before market peaks."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "advanced"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0125",
+    "type": "vocabulary",
+    "word": "Synchronize",
+    "hindiMeaning": "एक ही समय में होना",
+    "partOfSpeech": "verb",
+    "pronunciation": "SING-kruh-nyz",
+    "englishMeaning": "Cause to occur or operate at the same time or rate.",
+    "synonyms": [
+      "coordinate",
+      "harmonize",
+      "align"
+    ],
+    "antonyms": [
+      "desynchronize",
+      "clash"
+    ],
+    "examples": [
+      "Logistics hubs synchronize flight schedules with courier trucks.",
+      "The team members synchronized their watches prior to the rollout."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "beginner",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "root-words",
+      "verb",
+      "beginner"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-026",
+    "type": "vocabulary",
+    "word": "Substantiate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "प्रमाणित करना",
+    "englishMeaning": "Support a claim with evidence.",
+    "synonyms": [
+      "corroborate"
+    ],
+    "antonyms": [
+      "refute"
+    ],
+    "examples": [
+      "The firm could not substantiate its claim of lower emissions.",
+      "Receipts substantiated most of the disputed expenses."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-027",
+    "type": "vocabulary",
+    "word": "Supplant",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "स्थान लेना",
+    "englishMeaning": "Take the place of something established.",
+    "synonyms": [
+      "replace"
+    ],
+    "antonyms": [
+      "retain"
+    ],
+    "examples": [
+      "Electronic ledgers gradually supplanted paper registers.",
+      "The new route supplanted a service that had lost most of its passengers."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-028",
+    "type": "vocabulary",
+    "word": "Surmise",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "अनुमान लगाना",
+    "englishMeaning": "Infer something from limited evidence.",
+    "synonyms": [
+      "conjecture"
+    ],
+    "antonyms": [
+      "verify"
+    ],
+    "examples": [
+      "From the unopened post she surmised that the office had been closed for days.",
+      "The researchers could only surmise why two responses were identical."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-048",
+    "type": "vocabulary",
+    "word": "Scruple",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "नैतिक संकोच",
+    "englishMeaning": "A moral doubt about taking an action.",
+    "synonyms": [
+      "compunction"
+    ],
+    "antonyms": [
+      "moral indifference"
+    ],
+    "examples": [
+      "She had a scruple about charging people to view public records.",
+      "The broker acted without a scruple about the conflict of interest."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-vocab-049",
+    "type": "vocabulary",
+    "word": "Stigma",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "कलंक",
+    "englishMeaning": "A mark of social disgrace.",
+    "synonyms": [
+      "discredit"
+    ],
+    "antonyms": [
+      "honour"
+    ],
+    "examples": [
+      "The stigma attached to bankruptcy discouraged some borrowers from seeking advice.",
+      "The programme aimed to remove the stigma surrounding adult literacy classes."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "cetRelevance": "Practise meaning and word choice in context.",
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-salient",
+    "type": "vocabulary",
+    "word": "Salient",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "प्रमुख",
+    "englishMeaning": "Most noticeable or important.",
+    "synonyms": [
+      "prominent",
+      "notable"
+    ],
+    "antonyms": [
+      "inconspicuous"
+    ],
+    "examples": [
+      "the salient facts in a judgment",
+      "underline the salient differences"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-salubrious",
+    "type": "vocabulary",
+    "word": "Salubrious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "स्वास्थ्यकर",
+    "englishMeaning": "Conducive to health or well-being.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a salubrious climate",
+      "move to more salubrious surroundings"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-sanguine",
+    "type": "vocabulary",
+    "word": "Sanguine",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "आशावादी",
+    "englishMeaning": "Optimistic in difficult circumstances.",
+    "synonyms": [
+      "optimistic",
+      "hopeful"
+    ],
+    "antonyms": [
+      "pessimistic"
+    ],
+    "examples": [
+      "remain sanguine about recovery",
+      "a sanguine forecast despite losses"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-sardonic",
+    "type": "vocabulary",
+    "word": "Sardonic",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "कटु व्यंग्यपूर्ण",
+    "englishMeaning": "Mocking in a bitter or cynical way.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a sardonic smile",
+      "give a sardonic reply to praise"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-sedulous",
+    "type": "vocabulary",
+    "word": "Sedulous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "परिश्रमी",
+    "englishMeaning": "Showing sustained and careful effort.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a sedulous editor",
+      "sedulous attention to citations"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-specious",
+    "type": "vocabulary",
+    "word": "Specious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "भ्रामक रूप से विश्वसनीय",
+    "englishMeaning": "Seemingly convincing but actually wrong.",
+    "synonyms": [
+      "fallacious",
+      "misleading"
+    ],
+    "antonyms": [
+      "sound"
+    ],
+    "examples": [
+      "a specious justification for censorship",
+      "expose a specious analogy"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-staid",
+    "type": "vocabulary",
+    "word": "Staid",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "गंभीर और परंपरागत",
+    "englishMeaning": "Respectably conventional and somewhat dull.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a staid boardroom culture",
+      "a staid opening ceremony"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-stoic",
+    "type": "vocabulary",
+    "word": "Stoic",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सुख-दुःख में समभावी",
+    "englishMeaning": "Enduring hardship without showing distress.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a stoic response to defeat",
+      "remain stoic during a painful recovery"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-strident",
+    "type": "vocabulary",
+    "word": "Strident",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "कर्कश और आक्रामक",
+    "englishMeaning": "Unpleasantly forceful or loud.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a strident denunciation",
+      "tone down a strident advertisement"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-succinct",
+    "type": "vocabulary",
+    "word": "Succinct",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "सारगर्भित और संक्षिप्त",
+    "englishMeaning": "Briefly and clearly expressed.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a succinct statement of purpose",
+      "give a succinct answer"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-surreptitious",
+    "type": "vocabulary",
+    "word": "Surreptitious",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "चोरी-छिपे किया गया",
+    "englishMeaning": "Kept secret to avoid detection.",
+    "synonyms": [
+      "clandestine",
+      "covert"
+    ],
+    "antonyms": [
+      "overt"
+    ],
+    "examples": [
+      "a surreptitious glance at a phone",
+      "a surreptitious exchange of notes"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  }
+]

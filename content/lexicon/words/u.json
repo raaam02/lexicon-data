@@ -1,0 +1,378 @@
+[
+  {
+    "id": "vocab-0030",
+    "type": "vocabulary",
+    "word": "Ubiquitous",
+    "hindiMeaning": "सर्वव्यापी / हर जगह मौजूद",
+    "partOfSpeech": "adjective",
+    "pronunciation": "yoo-BIK-wih-tuhs",
+    "englishMeaning": "Present, appearing, or found everywhere.",
+    "synonyms": [
+      "omnipresent",
+      "pervasive",
+      "universal"
+    ],
+    "antonyms": [
+      "scarce",
+      "rare"
+    ],
+    "examples": [
+      "Smartphones have become ubiquitous across Indian cities.",
+      "QR codes are now ubiquitous in modern retail."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0055",
+    "type": "vocabulary",
+    "word": "Uncanny",
+    "hindiMeaning": "विचित्र / रहस्यमय",
+    "partOfSpeech": "adjective",
+    "pronunciation": "un-KAN-ee",
+    "englishMeaning": "Strange or mysterious, especially in an unsettling way.",
+    "synonyms": [
+      "eerie",
+      "unnatural",
+      "remarkable"
+    ],
+    "antonyms": [
+      "ordinary",
+      "familiar"
+    ],
+    "examples": [
+      "The algorithmic model predicted consumer churn with uncanny accuracy.",
+      "She felt an uncanny sense of déjà vu upon entering the hall."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "adjective",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "vocab-0069",
+    "type": "vocabulary",
+    "word": "Usurp",
+    "hindiMeaning": "हड़पना",
+    "partOfSpeech": "verb",
+    "pronunciation": "yoo-ZURP",
+    "englishMeaning": "Take a position of power or importance illegally or by force.",
+    "synonyms": [
+      "seize",
+      "arrogate",
+      "commandeer"
+    ],
+    "antonyms": [
+      "relinquish",
+      "surrender"
+    ],
+    "examples": [
+      "Dissident shareholders attempted to usurp executive authority.",
+      "Artificial intelligence could usurp routine clerical functions."
+    ],
+    "cetRelevance": "Original vocabulary learning material for synonym/antonym, sentence-completion and contextual comprehension practice; not claimed as an official past-paper word.",
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary",
+      "verb",
+      "intermediate"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-11-12",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-ulterior",
+    "type": "vocabulary",
+    "word": "Ulterior",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "छिपा हुआ",
+    "englishMeaning": "Kept concealed behind a stated purpose.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an ulterior motive for donating",
+      "suspect an ulterior agenda"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-umbrage",
+    "type": "vocabulary",
+    "word": "Umbrage",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "नाराज़गी",
+    "englishMeaning": "Offence or displeasure caused by a perceived slight.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "take umbrage at a joke",
+      "take umbrage over being excluded"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-unassailable",
+    "type": "vocabulary",
+    "word": "Unassailable",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अखंडनीय",
+    "englishMeaning": "Impossible to attack successfully or refute.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an unassailable legal argument",
+      "gain an unassailable lead"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-unctuous",
+    "type": "vocabulary",
+    "word": "Unctuous",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "बनावटी विनम्र",
+    "englishMeaning": "Excessively flattering in an insincere way.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an unctuous salesman",
+      "an unctuous apology"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-undermine",
+    "type": "vocabulary",
+    "word": "Undermine",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "कमज़ोर करना",
+    "englishMeaning": "Gradually weaken the basis of something.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "undermine trust through secrecy",
+      "undermine the foundation with tunnelling"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-unfettered",
+    "type": "vocabulary",
+    "word": "Unfettered",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "बंधनमुक्त",
+    "englishMeaning": "Free from restrictions or restraints.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "unfettered access to records",
+      "grant unfettered discretion"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-unprecedented",
+    "type": "vocabulary",
+    "word": "Unprecedented",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "अभूतपूर्व",
+    "englishMeaning": "Never previously known or experienced.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "an unprecedented volume of claims",
+      "an unprecedented judicial ruling"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-upbraid",
+    "type": "vocabulary",
+    "word": "Upbraid",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "कड़ी फटकार लगाना",
+    "englishMeaning": "Criticise someone sharply for a fault.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "upbraid a colleague for dishonesty",
+      "upbraid an agent over repeated errors"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-urbane",
+    "type": "vocabulary",
+    "word": "Urbane",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "शिष्ट और सुसंस्कृत",
+    "englishMeaning": "Suave, polished, and courteous.",
+    "synonyms": [
+      "suave",
+      "polished"
+    ],
+    "antonyms": [
+      "uncouth"
+    ],
+    "examples": [
+      "an urbane host",
+      "an urbane manner in interviews"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  },
+  {
+    "id": "cet-word-utilitarian",
+    "type": "vocabulary",
+    "word": "Utilitarian",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "उपयोगितापरक",
+    "englishMeaning": "Designed for practical use rather than beauty.",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "a utilitarian design",
+      "choose utilitarian furniture for the office"
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2,
+    "provenance": {
+      "kind": "original-practice",
+      "alignmentSource": "cetcell-brochure-2026",
+      "editorialReviewDate": "2026-12-09",
+      "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
+    }
+  }
+]
