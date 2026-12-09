@@ -682,5 +682,31 @@
       "editorialReviewDate": "2026-12-09",
       "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
     }
+  },
+  {
+    "id": "cet-word-supercilious",
+    "type": "vocabulary",
+    "word": "Supercilious",
+    "partOfSpeech": "adjective",
+    "englishMeaning": "Behaving as though you are better than other people and regard them with contempt.",
+    "hindiMeaning": "घमंडी और दूसरों को तुच्छ समझने वाला",
+    "synonyms": [
+      "haughty",
+      "arrogant",
+      "disdainful"
+    ],
+    "antonyms": [
+      "humble",
+      "unassuming"
+    ],
+    "examples": [
+      "The clerk's supercilious tone made a routine question feel like an intrusion.",
+      "Despite her years of experience, she welcomed beginners without a hint of a supercilious attitude."
+    ],
+    "difficulty": "advanced",
+    "tags": [
+      "vocabulary"
+    ],
+    "estimatedDuration": 2
   }
 ]
