@@ -1,0 +1,802 @@
+[
+  {
+    "id": "cet-word-account-for",
+    "type": "vocabulary",
+    "word": "Account for",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Explain why something happened or exists.",
+    "hindiMeaning": "का कारण समझाना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The new figures account for the sudden rise in electricity usage.",
+      "No theory could account for all the observations."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-at-the-expense-of",
+    "type": "vocabulary",
+    "word": "At the expense of",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "By sacrificing or causing harm to something else.",
+    "hindiMeaning": "की कीमत पर",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The team improved speed at the expense of accuracy.",
+      "The city expanded its roads at the expense of public green space."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-at-variance-with",
+    "type": "vocabulary",
+    "word": "At variance with",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "In disagreement or conflict with something.",
+    "hindiMeaning": "से मेल नहीं खाने वाला",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "His account was at variance with the signed statement.",
+      "The reported totals were at variance with the figures in the ledger."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-bear-on",
+    "type": "vocabulary",
+    "word": "Bear on",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Be relevant to the issue being considered.",
+    "hindiMeaning": "से संबंधित होना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The earlier ruling bears on the question of liability.",
+      "Several witnesses offered information that did not bear on the dispute."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-boil-down-to",
+    "type": "vocabulary",
+    "word": "Boil down to",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Have something as the main point or underlying issue.",
+    "hindiMeaning": "का मूल मुद्दा होना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The disagreement boils down to who should pay for delivery.",
+      "For many commuters the choice boils down to cost."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-bring-about",
+    "type": "vocabulary",
+    "word": "Bring about",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Cause a change or event to happen.",
+    "hindiMeaning": "घटित करना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "Higher evening fares brought about a change in travel habits.",
+      "The campaign helped bring about a review of the rules."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-by-virtue-of",
+    "type": "vocabulary",
+    "word": "By virtue of",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Because of a particular quality, position, or circumstance.",
+    "hindiMeaning": "के आधार पर",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "She had a casting vote by virtue of her position as chair.",
+      "The ramp qualifies for funding by virtue of its location at a public school."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-carry-out",
+    "type": "vocabulary",
+    "word": "Carry out",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Perform or implement a task, plan, or instruction.",
+    "hindiMeaning": "पूरा करना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The technicians carried out a safety inspection before opening the lift.",
+      "The team was given a week to carry out the survey."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-come-across",
+    "type": "vocabulary",
+    "word": "Come across",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Find or encounter by chance.",
+    "hindiMeaning": "संयोग से मिलना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "She came across the missing map while reorganising a drawer.",
+      "I came across your article when looking up local history."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-do-away-with",
+    "type": "vocabulary",
+    "word": "Do away with",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Remove or abolish something no longer wanted.",
+    "hindiMeaning": "हटा देना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The library did away with fees for short overdue loans.",
+      "The revised timetable did away with the longest transfer."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-draw-on",
+    "type": "vocabulary",
+    "word": "Draw on",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Use knowledge, experience, or resources as a basis or support.",
+    "hindiMeaning": "से सहायता लेना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The writer drew on interviews with retired nurses.",
+      "The trainees can draw on the archive to check old procedures."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-fall-back-on",
+    "type": "vocabulary",
+    "word": "Fall back on",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Use something as a reserve when the preferred option fails.",
+    "hindiMeaning": "का सहारा लेना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The team fell back on paper maps when the network went down.",
+      "With no regular work available, he fell back on his savings."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-follow-through-on",
+    "type": "vocabulary",
+    "word": "Follow through on",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Complete an action or carry a commitment to its conclusion.",
+    "hindiMeaning": "पर अमल करना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The board followed through on its promise to publish the report.",
+      "She agreed to improve signage and followed through on the commitment."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-get-around-to",
+    "type": "vocabulary",
+    "word": "Get around to",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Finally find time to do something previously postponed.",
+    "hindiMeaning": "आखिरकार समय निकालना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "I finally got around to repairing the cupboard door.",
+      "The editor never got around to reading the appendix."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-in-accordance-with",
+    "type": "vocabulary",
+    "word": "In accordance with",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "In agreement with a rule, instruction, or standard.",
+    "hindiMeaning": "के अनुरूप",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The laboratory disposed of the samples in accordance with safety rules.",
+      "The appeal was filed in accordance with the published procedure."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-in-conjunction-with",
+    "type": "vocabulary",
+    "word": "In conjunction with",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Together with or in combination with something else.",
+    "hindiMeaning": "के साथ मिलकर",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The library organised the exhibition in conjunction with a local museum.",
+      "Use the map in conjunction with the written directions."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-in-keeping-with",
+    "type": "vocabulary",
+    "word": "In keeping with",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Consistent with the style, practice, or values of something.",
+    "hindiMeaning": "के अनुरूप",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The architects chose materials in keeping with the building's original character.",
+      "The decision was in keeping with the club's tradition of open elections."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-in-lieu-of",
+    "type": "vocabulary",
+    "word": "In lieu of",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Instead of something else or as a replacement for it.",
+    "hindiMeaning": "के बदले में",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The organiser offered a voucher in lieu of a cash refund.",
+      "We planted three native trees in lieu of the hedge we removed."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-in-light-of",
+    "type": "vocabulary",
+    "word": "In light of",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Taking a newly relevant fact into consideration.",
+    "hindiMeaning": "को ध्यान में रखते हुए",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The committee revised its recommendation in light of the audit.",
+      "In light of the weather forecast, the race will start an hour earlier."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-in-response-to",
+    "type": "vocabulary",
+    "word": "In response to",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "As a result of something said or done.",
+    "hindiMeaning": "की प्रतिक्रिया में",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The shop changed its opening hours in response to customer feedback.",
+      "The editor corrected the caption in response to a reader's letter."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-in-spite-of",
+    "type": "vocabulary",
+    "word": "In spite of",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Despite a difficulty or opposing fact.",
+    "hindiMeaning": "के बावजूद",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The hikers reached the shelter in spite of the heavy rain.",
+      "The service opened on time in spite of staffing shortages."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-in-the-event-of",
+    "type": "vocabulary",
+    "word": "In the event of",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "If a stated event happens.",
+    "hindiMeaning": "की स्थिति में",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "In the event of a power cut, use the stairs.",
+      "The policy pays for replacement equipment in the event of theft."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-in-the-wake-of",
+    "type": "vocabulary",
+    "word": "In the wake of",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Following an event, often because of its effects.",
+    "hindiMeaning": "के बाद और उसके परिणामस्वरूप",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "Several roads closed in the wake of the flood.",
+      "The firm revised its procedures in the wake of the data loss."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-look-into",
+    "type": "vocabulary",
+    "word": "Look into",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Investigate or examine a matter.",
+    "hindiMeaning": "जाँच करना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The supervisor promised to look into the double charge.",
+      "An independent team looked into the cause of the accident."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-make-up-for",
+    "type": "vocabulary",
+    "word": "Make up for",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Compensate for a loss, shortfall, or disadvantage.",
+    "hindiMeaning": "की भरपाई करना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The extra class made up for the session cancelled on Monday.",
+      "Good service helped make up for the small menu."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-on-behalf-of",
+    "type": "vocabulary",
+    "word": "On behalf of",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "As the representative of another person or group.",
+    "hindiMeaning": "की ओर से",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "He accepted the award on behalf of his team.",
+      "The lawyer submitted the paperwork on behalf of the tenant."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-on-the-grounds-that",
+    "type": "vocabulary",
+    "word": "On the grounds that",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "For the stated reason that follows.",
+    "hindiMeaning": "इस आधार पर कि",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The appeal was rejected on the grounds that it was filed late.",
+      "The union challenged the policy on the grounds that it breached the contract."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-phase-out",
+    "type": "vocabulary",
+    "word": "Phase out",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Withdraw or discontinue something gradually.",
+    "hindiMeaning": "धीरे-धीरे बंद करना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The factory will phase out its old boilers over five years.",
+      "Several cities are phasing out paper tickets."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-put-up-with",
+    "type": "vocabulary",
+    "word": "Put up with",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Tolerate something unpleasant.",
+    "hindiMeaning": "बर्दाश्त करना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "Residents put up with the noise until the repairs were finished.",
+      "I could put up with a long walk if the route was safe."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-rule-out",
+    "type": "vocabulary",
+    "word": "Rule out",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Exclude something as a possibility.",
+    "hindiMeaning": "संभावना ख़ारिज करना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The doctor ruled out a fracture after examining the scan.",
+      "The rain did not rule out an afternoon match."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-single-out",
+    "type": "vocabulary",
+    "word": "Single out",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Select someone or something for particular attention.",
+    "hindiMeaning": "अलग से चुनना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The report singled out the archive for its careful record-keeping.",
+      "She did not want to single out one volunteer for a team achievement."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-stand-by",
+    "type": "vocabulary",
+    "word": "Stand by",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Continue to support a person, decision, or statement.",
+    "hindiMeaning": "पर कायम रहना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The researcher stood by her conclusions after the review.",
+      "The firm stands by its promise to replace defective parts."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-subject-to",
+    "type": "vocabulary",
+    "word": "Subject to",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Dependent on a stated condition or restriction.",
+    "hindiMeaning": "के अधीन या निर्भर",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The booking is confirmed subject to payment of a deposit.",
+      "The proposal is subject to approval by the finance committee."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-take-up",
+    "type": "vocabulary",
+    "word": "Take up",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Begin an activity, job, or course of study.",
+    "hindiMeaning": "शुरू करना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "He took up pottery after retiring.",
+      "She plans to take up the new post in January."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-to-the-detriment-of",
+    "type": "vocabulary",
+    "word": "To the detriment of",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "In a way that harms or weakens something.",
+    "hindiMeaning": "को नुकसान पहुँचाते हुए",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The department prioritised paperwork to the detriment of customer service.",
+      "The farm used groundwater faster than it could recover, to the detriment of nearby wells."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-weigh-up",
+    "type": "vocabulary",
+    "word": "Weigh up",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Consider the advantages and disadvantages before deciding.",
+    "hindiMeaning": "तौलना या विचार करना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "We weighed up the cost of moving against the longer commute.",
+      "The trustees must weigh up both proposals before voting."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-with-a-view-to",
+    "type": "vocabulary",
+    "word": "With a view to",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "With the intention of doing or achieving something.",
+    "hindiMeaning": "के उद्देश्य से",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The council mapped the footpaths with a view to improving access.",
+      "She attended the workshop with a view to switching careers."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-with-regard-to",
+    "type": "vocabulary",
+    "word": "With regard to",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Concerning a particular matter.",
+    "hindiMeaning": "के संबंध में",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The chairman answered several questions with regard to parking.",
+      "With regard to the revised invoice, please confirm the delivery date."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-with-the-exception-of",
+    "type": "vocabulary",
+    "word": "With the exception of",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Excluding the stated person or thing.",
+    "hindiMeaning": "को छोड़कर",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "All stalls opened with the exception of the vegetable stand.",
+      "The rooms have windows with the exception of the storage cupboard."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-without-prejudice-to",
+    "type": "vocabulary",
+    "word": "Without prejudice to",
+    "partOfSpeech": "phrase",
+    "englishMeaning": "Without affecting an existing right, claim, or decision.",
+    "hindiMeaning": "पर प्रतिकूल असर डाले बिना",
+    "synonyms": [],
+    "antonyms": [],
+    "examples": [
+      "The parties agreed to the temporary arrangement without prejudice to their existing rights.",
+      "The payment was made without prejudice to the tenant's outstanding claim."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "phrases"
+    ],
+    "estimatedDuration": 2
+  }
+]
