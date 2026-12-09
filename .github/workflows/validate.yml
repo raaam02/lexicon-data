@@ -22,4 +22,7 @@ jobs:
             exit 1
           fi
       - uses: actions/checkout@v4
-      - run: python3 scripts/catalog.py
+      - name: Validate catalog and published answer IDs
+        run: |
+          git fetch origin published:refs/remotes/origin/published
+          python3 scripts/catalog.py --compare-ref origin/published
