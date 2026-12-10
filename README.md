@@ -14,8 +14,22 @@ Run `python scripts/catalog.py` to validate the whole catalog. To check the stag
 
 ## Publish
 
+### VARC study feeds
+
+Edit original material under `content/study/grammar/`, `content/study/reading/`,
+`content/study/verbal-ability/`, and `content/study/quizzes/`. Each file contains
+an array of complete lessons and becomes one stable download chunk. Use the
+nearby records as examples for the app's lesson format. Keep an RC passage and
+its questions in one record. Standalone quizzes and grammar drills can also
+appear in timed VARC.
+
+Preserve existing lesson and question IDs for ordinary edits. When changing
+an answer key or its options, assign a new question ID so stored attempts keep
+their original meaning. The PR and publisher check this rule against the live
+feed. Imported past papers and their images stay in the app's offline bank.
+
 A validated change on `main` generates minified UTF-8 files on the `published` branch. The stable source filename identifies its download chunk. A changed chunk gets a new SHA-256 path, and unchanged chunks retain their paths. Each chunk targets 256 KiB and may not exceed 512 KiB. If a chunk exceeds the limit, move some entries into a new file with a distinct name.
 
 The manifest is at `https://raw.githubusercontent.com/raaam02/lexicon-data/published/manifest.json`. Bundle seed data remains usable on first launch offline.
 
-Use `python scripts/catalog.py --publish /path/to/output` for a local preview. The published format is a manifest with per-feed revisions and `{ "schemaVersion": 1, "records": [...] }` chunk files. The lexicon currently uses one definition per stable entry. Study and game feeds can add their own schemas when introduced.
+Use `python scripts/catalog.py --publish /path/to/output` for a local preview. The published format is a manifest with per-feed revisions and `{ "schemaVersion": 1, "records": [...] }` chunk files. The lexicon uses one definition per stable entry. Each study feed has its own revision and chunk hashes.

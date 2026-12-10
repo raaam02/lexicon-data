@@ -30,7 +30,7 @@ jobs:
             git -C "$output" init -b published
           fi
           python3 scripts/catalog.py --publish "$output"
-          git -C "$output" add manifest.json lexicon
+          git -C "$output" add manifest.json lexicon grammar reading verbal-ability quizzes
           if git -C "$output" diff --cached --quiet; then
             exit 0
           fi
