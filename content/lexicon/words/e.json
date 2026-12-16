@@ -3206,5 +3206,32 @@
       "editorialReviewDate": "2026-12-09",
       "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
     }
+  },
+  {
+    "id": "cet-word-entrenched",
+    "type": "vocabulary",
+    "word": "Entrenched",
+    "partOfSpeech": "adjective",
+    "hindiMeaning": "गहराई से जमा हुआ / दृढ़",
+    "englishMeaning": "Firmly established and unlikely to change easily.",
+    "synonyms": [
+      "ingrained",
+      "deep-rooted",
+      "established"
+    ],
+    "antonyms": [
+      "fleeting",
+      "superficial"
+    ],
+    "examples": [
+      "Entrenched privilege often resists institutional reform.",
+      "Overcoming entrenched habits requires consistent effort and clear feedback."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2
   }
 ]

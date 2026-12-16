@@ -1271,5 +1271,59 @@
       "editorialReviewDate": "2026-12-09",
       "difficultyBasis": "editorial-estimate-not-percentile-calibrated"
     }
+  },
+  {
+    "id": "cet-word-paradox",
+    "type": "vocabulary",
+    "word": "Paradox",
+    "partOfSpeech": "noun",
+    "hindiMeaning": "विरोधाभास",
+    "englishMeaning": "A seemingly absurd or self-contradictory statement or situation that proves to be true.",
+    "synonyms": [
+      "contradiction",
+      "irony",
+      "anomaly"
+    ],
+    "antonyms": [
+      "consistency",
+      "certainty"
+    ],
+    "examples": [
+      "It is a paradox that faster communication often leaves people feeling less connected.",
+      "The study explored the paradox of rising productivity alongside stagnant wages."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2
+  },
+  {
+    "id": "cet-word-proliferate",
+    "type": "vocabulary",
+    "word": "Proliferate",
+    "partOfSpeech": "verb",
+    "hindiMeaning": "तेज़ी से बढ़ना / फैलना",
+    "englishMeaning": "Increase rapidly in numbers or multiply quickly.",
+    "synonyms": [
+      "multiply",
+      "mushroom",
+      "burgeon"
+    ],
+    "antonyms": [
+      "dwindle",
+      "diminish"
+    ],
+    "examples": [
+      "Social media platforms proliferate globally as smartphone access expands.",
+      "Local delivery startups began to proliferate after urban demand surged."
+    ],
+    "difficulty": "intermediate",
+    "tags": [
+      "mba-cet",
+      "vocabulary"
+    ],
+    "estimatedDuration": 2
   }
 ]
